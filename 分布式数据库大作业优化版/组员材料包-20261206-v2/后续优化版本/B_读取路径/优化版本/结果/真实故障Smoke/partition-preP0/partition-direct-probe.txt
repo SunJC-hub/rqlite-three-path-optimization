@@ -1,0 +1,13 @@
+timestamp=2026-12-27T04:42:07+08:00
+--- node 4007 level=none freshness=1s ---
+{"results":[],"error":"stale read"}
+HTTP 200
+--- node 4007 freshness_strict ---
+{"results":[],"error":"stale read"}
+HTTP 200
+--- node 4009 level=none freshness=1s ---
+{"results":[{"columns":["COUNT(*)"],"types":["integer"],"values":[[20000]]}]}
+HTTP 200
+--- node 4009 freshness_strict ---
+{"results":[{"columns":["COUNT(*)"],"types":["integer"],"values":[[20000]]}]}
+HTTP 200

@@ -1,0 +1,11 @@
+timestamp=2026-12-27T04:39:30+08:00
+go=go version go1.27.4 linux/amd64
+rqlited=rqlited 10 linux amd64 go1.27.4 sqlite3.54.1 (commit unknown, compiler gc)
+kernel=Linux DESKTOP-B99QU0H 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+nproc=12
+data_root=/dev/shm/rqlite-b-smoke
+data_root_fstype=
+candidate_sha256=23d5530b6ba53a8c03e207e7fb6c66d45489da40de14e1a18b8005933112bc52
+preP0_sha256=4277e10689ce9cc1635a5c7c47e916509b9f5f38f19235f1acc6b1a321e3095c
+original_sha256=1e2a7f9251df25ad02879d23f96d660f912eeb6502309d962361bfb1d2cf97fe
+rqload_sha256=6b9c3f3b1a34164c9f8911e0415ad86c1d00cdceec92876ac000b218a0be64e6

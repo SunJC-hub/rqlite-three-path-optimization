@@ -1,0 +1,23 @@
+# Python / editor / OS
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Local build and runtime artifacts
+*.exe
+*.test
+*.out
+*.pprof
+build/
+.idea/
+.vscode/
+
+# Local temporary data and credentials
+*.pid
+*.stop
+*.log
+.env
+.env.*
+

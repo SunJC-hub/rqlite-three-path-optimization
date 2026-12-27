@@ -1,0 +1,573 @@
+{
+  "batches": {
+    "第一批": {
+      "label": "第一批",
+      "groups": {
+        "healthy": {
+          "variants": {
+            "native": {
+              "n": 5,
+              "qps_median": 16635.1,
+              "qps_min": 11665.6,
+              "qps_max": 17832.5,
+              "p50_ms_median": 1.186,
+              "p99_ms_median": 8.981,
+              "p999_ms_median": 13.568,
+              "max_ms_median": 35.025,
+              "max_ms_max": 93.529,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 176.0,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 176.0,
+              "client_side_cpu_us_per_read_median": 105.8,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "proxy": {
+              "n": 5,
+              "qps_median": 10202.5,
+              "qps_min": 9153.7,
+              "qps_max": 10508.4,
+              "p50_ms_median": 2.454,
+              "p99_ms_median": 10.678,
+              "p999_ms_median": 14.794,
+              "max_ms_median": 30.241,
+              "max_ms_max": 51.965,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 123.9,
+              "router_cpu_pct_median": 217.4,
+              "combined_client_side_cpu_pct_median": 341.3,
+              "client_side_cpu_us_per_read_median": 339.2,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "inproc": {
+              "n": 5,
+              "qps_median": 11850.1,
+              "qps_min": 8991.1,
+              "qps_max": 14129.7,
+              "p50_ms_median": 1.573,
+              "p99_ms_median": 12.08,
+              "p999_ms_median": 17.428,
+              "max_ms_median": 32.091,
+              "max_ms_max": 87.096,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 185.4,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 185.4,
+              "client_side_cpu_us_per_read_median": 147.9,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            }
+          },
+          "paired_ratios": {
+            "inproc_vs_native_pct": [
+              79.7,
+              71.2,
+              83.0,
+              79.2,
+              77.1
+            ],
+            "inproc_vs_native_pct_median": 79.2,
+            "inproc_vs_native_pct_min": 71.2,
+            "inproc_vs_native_pct_max": 83.0,
+            "inproc_vs_proxy_pct": [
+              152.4,
+              116.1,
+              111.0,
+              134.8,
+              89.7
+            ],
+            "inproc_vs_proxy_pct_median": 116.1,
+            "inproc_vs_proxy_pct_min": 89.7,
+            "inproc_vs_proxy_pct_max": 152.4
+          }
+        },
+        "sigstop": {
+          "variants": {
+            "native": {
+              "n": 5,
+              "qps_median": 10990.2,
+              "qps_min": 10844.0,
+              "qps_max": 12035.8,
+              "p50_ms_median": 1.28,
+              "p99_ms_median": 10.09,
+              "p999_ms_median": 15.268,
+              "max_ms_median": 5019.659,
+              "max_ms_max": 5037.238,
+              "final_errors_total": 31,
+              "client_cpu_pct_median": 129.9,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 129.9,
+              "client_side_cpu_us_per_read_median": 116.6,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "proxy": {
+              "n": 5,
+              "qps_median": 9589.2,
+              "qps_min": 5359.7,
+              "qps_max": 9943.9,
+              "p50_ms_median": 2.547,
+              "p99_ms_median": 11.587,
+              "p999_ms_median": 16.844,
+              "max_ms_median": 255.558,
+              "max_ms_max": 267.063,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 117.8,
+              "router_cpu_pct_median": 203.8,
+              "combined_client_side_cpu_pct_median": 321.7,
+              "client_side_cpu_us_per_read_median": 338.4,
+              "timeout_runs": 5,
+              "timeouts_total": 160,
+              "successful_fallbacks_total": 160,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "inproc": {
+              "n": 5,
+              "qps_median": 11838.0,
+              "qps_min": 6545.2,
+              "qps_max": 12251.1,
+              "p50_ms_median": 1.51,
+              "p99_ms_median": 12.546,
+              "p999_ms_median": 20.746,
+              "max_ms_median": 256.164,
+              "max_ms_max": 269.056,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 171.2,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 171.2,
+              "client_side_cpu_us_per_read_median": 147.2,
+              "timeout_runs": 3,
+              "timeouts_total": 96,
+              "successful_fallbacks_total": 96,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            }
+          },
+          "paired_ratios": {
+            "inproc_vs_native_pct": [
+              98.4,
+              95.7,
+              111.1,
+              111.5,
+              59.9
+            ],
+            "inproc_vs_native_pct_median": 98.4,
+            "inproc_vs_native_pct_min": 59.9,
+            "inproc_vs_native_pct_max": 111.5,
+            "inproc_vs_proxy_pct": [
+              119.0,
+              117.0,
+              125.2,
+              127.8,
+              122.1
+            ],
+            "inproc_vs_proxy_pct_median": 122.1,
+            "inproc_vs_proxy_pct_min": 117.0,
+            "inproc_vs_proxy_pct_max": 127.8
+          }
+        }
+      }
+    },
+    "第二批": {
+      "label": "第二批",
+      "groups": {
+        "healthy": {
+          "variants": {
+            "native": {
+              "n": 5,
+              "qps_median": 17472.7,
+              "qps_min": 16276.6,
+              "qps_max": 17958.8,
+              "p50_ms_median": 1.131,
+              "p99_ms_median": 8.848,
+              "p999_ms_median": 13.436,
+              "max_ms_median": 33.572,
+              "max_ms_max": 43.935,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 174.5,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 174.5,
+              "client_side_cpu_us_per_read_median": 102.2,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "proxy": {
+              "n": 5,
+              "qps_median": 9690.7,
+              "qps_min": 9504.2,
+              "qps_max": 10980.9,
+              "p50_ms_median": 2.522,
+              "p99_ms_median": 12.103,
+              "p999_ms_median": 20.363,
+              "max_ms_median": 45.219,
+              "max_ms_max": 59.081,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 123.8,
+              "router_cpu_pct_median": 217.8,
+              "combined_client_side_cpu_pct_median": 341.6,
+              "client_side_cpu_us_per_read_median": 344.4,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "inproc": {
+              "n": 5,
+              "qps_median": 14009.9,
+              "qps_min": 12215.2,
+              "qps_max": 14342.5,
+              "p50_ms_median": 1.324,
+              "p99_ms_median": 10.503,
+              "p999_ms_median": 14.787,
+              "max_ms_median": 38.276,
+              "max_ms_max": 47.271,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 180.0,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 180.0,
+              "client_side_cpu_us_per_read_median": 132.3,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            }
+          },
+          "paired_ratios": {
+            "inproc_vs_native_pct": [
+              80.2,
+              84.6,
+              74.5,
+              81.3,
+              75.0
+            ],
+            "inproc_vs_native_pct_median": 80.2,
+            "inproc_vs_native_pct_min": 74.5,
+            "inproc_vs_native_pct_max": 84.6,
+            "inproc_vs_proxy_pct": [
+              142.2,
+              149.6,
+              138.0,
+              130.6,
+              128.2
+            ],
+            "inproc_vs_proxy_pct_median": 138.0,
+            "inproc_vs_proxy_pct_min": 128.2,
+            "inproc_vs_proxy_pct_max": 149.6
+          }
+        },
+        "sigstop": {
+          "variants": {
+            "native": {
+              "n": 5,
+              "qps_median": 12469.3,
+              "qps_min": 10376.3,
+              "qps_max": 12597.3,
+              "p50_ms_median": 1.15,
+              "p99_ms_median": 8.624,
+              "p999_ms_median": 12.652,
+              "max_ms_median": 5017.979,
+              "max_ms_max": 5029.368,
+              "final_errors_total": 9,
+              "client_cpu_pct_median": 129.2,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 129.2,
+              "client_side_cpu_us_per_read_median": 104.6,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "proxy": {
+              "n": 5,
+              "qps_median": 9377.2,
+              "qps_min": 9106.1,
+              "qps_max": 10253.9,
+              "p50_ms_median": 2.586,
+              "p99_ms_median": 12.584,
+              "p999_ms_median": 20.516,
+              "max_ms_median": 254.352,
+              "max_ms_max": 257.433,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 117.1,
+              "router_cpu_pct_median": 205.9,
+              "combined_client_side_cpu_pct_median": 323.0,
+              "client_side_cpu_us_per_read_median": 341.9,
+              "timeout_runs": 3,
+              "timeouts_total": 96,
+              "successful_fallbacks_total": 96,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "inproc": {
+              "n": 5,
+              "qps_median": 12674.9,
+              "qps_min": 10681.8,
+              "qps_max": 13075.4,
+              "p50_ms_median": 1.469,
+              "p99_ms_median": 11.167,
+              "p999_ms_median": 15.771,
+              "max_ms_median": 256.001,
+              "max_ms_max": 258.312,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 167.9,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 167.9,
+              "client_side_cpu_us_per_read_median": 139.1,
+              "timeout_runs": 5,
+              "timeouts_total": 160,
+              "successful_fallbacks_total": 160,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            }
+          },
+          "paired_ratios": {
+            "inproc_vs_native_pct": [
+              115.6,
+              96.5,
+              101.5,
+              85.7,
+              123.0
+            ],
+            "inproc_vs_native_pct_median": 101.5,
+            "inproc_vs_native_pct_min": 85.7,
+            "inproc_vs_native_pct_max": 123.0,
+            "inproc_vs_proxy_pct": [
+              127.5,
+              132.4,
+              133.6,
+              117.3,
+              136.1
+            ],
+            "inproc_vs_proxy_pct_median": 132.4,
+            "inproc_vs_proxy_pct_min": 117.3,
+            "inproc_vs_proxy_pct_max": 136.1
+          }
+        }
+      }
+    },
+    "合并10轮": {
+      "label": "合并10轮",
+      "groups": {
+        "healthy": {
+          "variants": {
+            "native": {
+              "n": 10,
+              "qps_median": 17143.9,
+              "qps_min": 11665.6,
+              "qps_max": 17958.8,
+              "p50_ms_median": 1.15,
+              "p99_ms_median": 8.889,
+              "p999_ms_median": 13.496,
+              "max_ms_median": 34.299,
+              "max_ms_max": 93.529,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 175.4,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 175.4,
+              "client_side_cpu_us_per_read_median": 103.5,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "proxy": {
+              "n": 10,
+              "qps_median": 9936.3,
+              "qps_min": 9153.7,
+              "qps_max": 10980.9,
+              "p50_ms_median": 2.478,
+              "p99_ms_median": 11.766,
+              "p999_ms_median": 18.928,
+              "max_ms_median": 41.943,
+              "max_ms_max": 59.081,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 123.9,
+              "router_cpu_pct_median": 217.6,
+              "combined_client_side_cpu_pct_median": 341.5,
+              "client_side_cpu_us_per_read_median": 339.9,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "inproc": {
+              "n": 10,
+              "qps_median": 13659.7,
+              "qps_min": 8991.1,
+              "qps_max": 14342.5,
+              "p50_ms_median": 1.373,
+              "p99_ms_median": 10.793,
+              "p999_ms_median": 15.127,
+              "max_ms_median": 34.632,
+              "max_ms_max": 87.096,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 183.6,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 183.6,
+              "client_side_cpu_us_per_read_median": 133.6,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            }
+          },
+          "paired_ratios": {
+            "inproc_vs_native_pct": [
+              79.7,
+              71.2,
+              83.0,
+              79.2,
+              77.1,
+              80.2,
+              84.6,
+              74.5,
+              81.3,
+              75.0
+            ],
+            "inproc_vs_native_pct_median": 79.4,
+            "inproc_vs_native_pct_min": 71.2,
+            "inproc_vs_native_pct_max": 84.6,
+            "inproc_vs_proxy_pct": [
+              152.4,
+              116.1,
+              111.0,
+              134.8,
+              89.7,
+              142.2,
+              149.6,
+              138.0,
+              130.6,
+              128.2
+            ],
+            "inproc_vs_proxy_pct_median": 132.7,
+            "inproc_vs_proxy_pct_min": 89.7,
+            "inproc_vs_proxy_pct_max": 152.4
+          }
+        },
+        "sigstop": {
+          "variants": {
+            "native": {
+              "n": 10,
+              "qps_median": 11428.4,
+              "qps_min": 10376.3,
+              "qps_max": 12597.3,
+              "p50_ms_median": 1.231,
+              "p99_ms_median": 9.533,
+              "p999_ms_median": 13.948,
+              "max_ms_median": 5019.084,
+              "max_ms_max": 5037.238,
+              "final_errors_total": 40,
+              "client_cpu_pct_median": 129.5,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 129.5,
+              "client_side_cpu_us_per_read_median": 113.1,
+              "timeout_runs": 0,
+              "timeouts_total": 0,
+              "successful_fallbacks_total": 0,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "proxy": {
+              "n": 10,
+              "qps_median": 9465.5,
+              "qps_min": 5359.7,
+              "qps_max": 10253.9,
+              "p50_ms_median": 2.567,
+              "p99_ms_median": 11.7,
+              "p999_ms_median": 17.166,
+              "max_ms_median": 255.522,
+              "max_ms_max": 267.063,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 117.4,
+              "router_cpu_pct_median": 204.9,
+              "combined_client_side_cpu_pct_median": 322.4,
+              "client_side_cpu_us_per_read_median": 340.1,
+              "timeout_runs": 8,
+              "timeouts_total": 256,
+              "successful_fallbacks_total": 256,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            },
+            "inproc": {
+              "n": 10,
+              "qps_median": 12100.7,
+              "qps_min": 6545.2,
+              "qps_max": 13075.4,
+              "p50_ms_median": 1.506,
+              "p99_ms_median": 11.8,
+              "p999_ms_median": 18.847,
+              "max_ms_median": 256.082,
+              "max_ms_max": 269.056,
+              "final_errors_total": 0,
+              "client_cpu_pct_median": 168.5,
+              "router_cpu_pct_median": null,
+              "combined_client_side_cpu_pct_median": 168.5,
+              "client_side_cpu_us_per_read_median": 143.4,
+              "timeout_runs": 8,
+              "timeouts_total": 256,
+              "successful_fallbacks_total": 256,
+              "semantic_errors_total": 0,
+              "router_client_errors_total": 0
+            }
+          },
+          "paired_ratios": {
+            "inproc_vs_native_pct": [
+              98.4,
+              95.7,
+              111.1,
+              111.5,
+              59.9,
+              115.6,
+              96.5,
+              101.5,
+              85.7,
+              123.0
+            ],
+            "inproc_vs_native_pct_median": 99.9,
+            "inproc_vs_native_pct_min": 59.9,
+            "inproc_vs_native_pct_max": 123.0,
+            "inproc_vs_proxy_pct": [
+              119.0,
+              117.0,
+              125.2,
+              127.8,
+              122.1,
+              127.5,
+              132.4,
+              133.6,
+              117.3,
+              136.1
+            ],
+            "inproc_vs_proxy_pct_median": 126.4,
+            "inproc_vs_proxy_pct_min": 117.0,
+            "inproc_vs_proxy_pct_max": 136.1
+          }
+        }
+      }
+    }
+  }
+}

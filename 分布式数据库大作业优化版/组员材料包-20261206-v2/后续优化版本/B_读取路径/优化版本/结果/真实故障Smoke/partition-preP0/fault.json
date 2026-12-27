@@ -1,0 +1,6 @@
+{
+  "injection": "tc drop node4 Raft 4008; HTTP 4007 stays up",
+  "block_at_ms": 94,
+  "collect_at_ms": 12034,
+  "writer": false
+}

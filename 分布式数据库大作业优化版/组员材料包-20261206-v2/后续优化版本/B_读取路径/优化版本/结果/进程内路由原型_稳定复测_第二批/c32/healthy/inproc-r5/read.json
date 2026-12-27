@@ -1,0 +1,84 @@
+{
+  "label": "inproc-c32",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:4001"
+  ],
+  "concurrency": 32,
+  "duration_sec": 18.003,
+  "requests": 219905,
+  "errors": 0,
+  "statements": 219905,
+  "requests_per_sec": 12215.168,
+  "statements_per_sec": 12215.168,
+  "latency": {
+    "count": 219905,
+    "mean_us": 2618.78,
+    "p50_us": 1528,
+    "p90_us": 6544,
+    "p95_us": 8163,
+    "p99_us": 11385,
+    "p999_us": 15372,
+    "min_us": 112,
+    "max_us": 38276
+  },
+  "start": "2026-12-27T20:45:06.621393824+08:00",
+  "end": "2026-12-27T20:45:26.624011731+08:00",
+  "extra": {
+    "freshness": "1s",
+    "freshness_strict": "false",
+    "lag_threshold": "200",
+    "leader": "http://127.0.0.1:4001",
+    "level": "none",
+    "replicas": "http://127.0.0.1:4007,http://127.0.0.1:4009",
+    "total_elapsed_sec": "20.003",
+    "transport": "in-process-roundtripper",
+    "warmup": "2s"
+  },
+  "routing": {
+    "leader": "http://127.0.0.1:4001",
+    "leader_commit": 17262,
+    "leader_last_poll_ns": 1798375526424351831,
+    "leader_poll_errors": 0,
+    "replica_timeout_ms": 250,
+    "total": 247346,
+    "leader_hits": 0,
+    "replica_hits": 247346,
+    "fallbacks": 0,
+    "errors": 0,
+    "client_errors": 0,
+    "client_cancels": 0,
+    "replica_timeouts": 0,
+    "successful_fallbacks": 0,
+    "replica_status_errors": 0,
+    "replica_semantic_errors": 0,
+    "replicas": [
+      {
+        "addr": "http://127.0.0.1:4007",
+        "healthy": true,
+        "applied_index": 17263,
+        "lag": 0,
+        "attempts": 156244,
+        "hits": 156244,
+        "errors": 0,
+        "successes": 156244,
+        "in_flight": 0,
+        "blocked_until_ns": 0,
+        "cooldown_entries": 0
+      },
+      {
+        "addr": "http://127.0.0.1:4009",
+        "healthy": true,
+        "applied_index": 17261,
+        "lag": 1,
+        "attempts": 91102,
+        "hits": 91102,
+        "errors": 0,
+        "successes": 91102,
+        "in_flight": 0,
+        "blocked_until_ns": 0,
+        "cooldown_entries": 0
+      }
+    ]
+  }
+}

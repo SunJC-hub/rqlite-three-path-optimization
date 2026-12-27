@@ -1,0 +1,84 @@
+--- rqadapt_build.go
++++ rqadapt_build.go
+@@ -38,18 +38,19 @@
+ 	flagTransaction = flag.Bool("transaction", true, "use transaction batching")
+ )
+ 
+-var workload = flag.String("workload", "dynamic", "write workload: dynamic")
++var workload = flag.String("workload", "dynamic", "write workload: dynamic or mixed")
++var mixedRate = flag.Int("mixed-rate", 50000, "planned SQL arrivals per second for the mixed workload")
+ 
+ func main() {
+ 	flag.Parse()
+ 	explicit := make(map[string]bool)
+ 	flag.Visit(func(f *flag.Flag) { explicit[f.Name] = true })
+ 	switch *workload {
+-	case "dynamic":
++	case "dynamic", "mixed":
+ 		configureDynamic(explicit)
+ 		runDynamic()
+ 	default:
+-		fmt.Fprintln(os.Stderr, "workload must be dynamic")
++		fmt.Fprintln(os.Stderr, "workload must be dynamic or mixed")
+ 		os.Exit(2)
+ 	}
+ }
+@@ -150,6 +151,16 @@
+ }
+ func runDynamic() {
+ 	specs := []phaseSpec{{"low1", 0, 30, 1000}, {"medium", 30, 60, 15000}, {"high1", 60, 90, 50000}, {"preburst", 90, 100, 5000}, {"burst", 100, 110, 60000}, {"postburst", 110, 120, 5000}, {"low2", 120, 150, 1000}, {"high2", 150, 180, 50000}}
++	mixed := *workload == "mixed"
++	if mixed {
++		if *mixedRate < 1 || *mixedRate > 100000 {
++			fmt.Fprintln(os.Stderr, "mixed-rate must be between 1 and 100000 SQL/s")
++			os.Exit(2)
++		}
++		rate := *mixedRate
++		specs = []phaseSpec{{"warmup", 0, 2, rate}, {"before_reads", 2, 10, rate},
++			{"with_reads", 10, 22, rate}, {"after_reads", 22, 30, rate}}
++	}
+ 	for i := range specs {
+ 		specs[i].Start *= *flagScale
+ 		specs[i].End *= *flagScale
+@@ -177,6 +188,9 @@
+ 	out := bufio.NewWriterSize(records, 1<<20)
+ 	fmt.Fprintln(out, "start_s,end_s,batch,service_us,oldest_arrival_s,newest_arrival_s,ok,queue_after")
+ 	start := time.Now()
++	if mixed {
++		fmt.Printf("WRITE_START_NS=%d\n", start.UnixNano())
++	}
+ 	var arrived, completed atomic.Int64
+ 	var feedbackTrace []feedbackPoint
+ 	ctrlDone := make(chan struct{})
+@@ -281,6 +295,8 @@
+ 	out.Flush()
+ 	var service []int64
+ 	var all []int64
++	var measured []int64
++	measuredViolations := 0
+ 	var ack, errors int64
+ 	phases := make([]map[string]any, 0, 8)
+ 	for _, r := range results {
+@@ -301,11 +317,21 @@
+ 				viol++
+ 			}
+ 		}
++		if mixed && i > 0 {
++			measured = append(measured, lats...)
++			measuredViolations += viol
++		}
+ 		phases = append(phases, map[string]any{"name": p.Name, "start_s": p.Start, "end_s": p.End, "offered_rate": p.Rate, "statements": len(lats), "e2e_p50_us": quant(lats, .5), "e2e_p99_us": quant(lats, .99), "e2e_p999_us": quant(lats, .999), "slo_violations": viol})
+ 	}
+ 	sort.Slice(all, func(i, j int) bool { return all[i] < all[j] })
+ 	sort.Slice(service, func(i, j int) bool { return service[i] < service[j] })
+-	s := map[string]any{"label": *flagLabel, "offered_statements": total, "acknowledged_statements": ack, "error_statements": errors, "duration_sec": elapsed, "arrival_duration_sec": specs[7].End, "statements_per_sec": float64(ack) / elapsed, "e2e_p50_us": quant(all, .5), "e2e_p99_us": quant(all, .99), "e2e_p999_us": quant(all, .999), "service_p99_us": quant(service, .99), "max_queue": maxQueue.Load(), "max_generator_lag_ms": float64(maxLag.Load()) / 1e6, "final_batch": batch.Load(), "phases": phases, "target_p99_us": flagTargetP99.Microseconds(), "controller_signal": "fixed batch; feedback disabled", "time_scale": *flagScale}
++	s := map[string]any{"label": *flagLabel, "offered_statements": total, "acknowledged_statements": ack, "error_statements": errors, "duration_sec": elapsed, "arrival_duration_sec": specs[len(specs)-1].End, "statements_per_sec": float64(ack) / elapsed, "e2e_p50_us": quant(all, .5), "e2e_p99_us": quant(all, .99), "e2e_p999_us": quant(all, .999), "service_p99_us": quant(service, .99), "max_queue": maxQueue.Load(), "max_generator_lag_ms": float64(maxLag.Load()) / 1e6, "final_batch": batch.Load(), "phases": phases, "target_p99_us": flagTargetP99.Microseconds(), "controller_signal": "fixed batch; feedback disabled", "time_scale": *flagScale}
++	if mixed {
++		sort.Slice(measured, func(i, j int) bool { return measured[i] < measured[j] })
++		s["measured_e2e_p99_us"] = quant(measured, .99)
++		s["measured_statements"] = len(measured)
++		s["measured_slo_violations"] = measuredViolations
++	}
+ 	s["flush_after_ms"] = flushAfter.Milliseconds()
+ 	if *feedback {
+ 		s["controller_signal"] = "HTTP batch p99, actual arrivals/completions, channel backlog and change"

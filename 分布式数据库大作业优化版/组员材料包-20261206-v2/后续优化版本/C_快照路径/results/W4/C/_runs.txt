@@ -1,0 +1,49 @@
+[01:06:51] ===== prepare data: fresh cluster (autosnap ON) + preload 500000 rows =====
+[01:07:53] orders rows after preload: 500000
+[01:07:53] preload elapsed: 49.717s rows/s=10056.917
+[01:07:53] ===== strategy=default rep=1 (SNAPFLAGS='') =====
+[01:08:22] leader=node1(4001) snaps_before=1 wal0=0MB
+[01:09:20] default rep1 done: snaps=1 wal_peak=21MB snapdur=0.140531s rto=117ms
+[01:09:20] ===== strategy=high rep=1 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:09:48] leader=node1(4001) snaps_before=3 wal0=0MB
+[01:10:47] high rep1 done: snaps=0 wal_peak=87MB snapdur=0.226247s rto=225ms
+[01:10:47] ===== strategy=dynamic rep=1 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:11:16] leader=node1(4001) snaps_before=1 wal0=0MB
+[01:12:20] dynamic rep1 done: snaps=1 wal_peak=20MB snapdur=0.043284s rto=117ms
+[01:12:20] ===== strategy=high rep=2 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:12:49] leader=node1(4001) snaps_before=3 wal0=0MB
+[01:13:48] high rep2 done: snaps=0 wal_peak=82MB snapdur=0.289832s rto=116ms
+[01:13:48] ===== strategy=dynamic rep=2 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:14:17] leader=node1(4001) snaps_before=1 wal0=0MB
+[01:15:21] dynamic rep2 done: snaps=1 wal_peak=19MB snapdur=0.140987s rto=117ms
+[01:15:21] ===== strategy=default rep=2 (SNAPFLAGS='') =====
+[01:15:50] leader=node3(4005) snaps_before=1 wal0=0MB
+[01:16:47] default rep2 done: snaps=1 wal_peak=16MB snapdur=0.118329s rto=116ms
+[01:16:47] ===== strategy=dynamic rep=3 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:17:16] leader=node3(4005) snaps_before=3 wal0=0MB
+[01:18:21] dynamic rep3 done: snaps=-2 wal_peak=18MB snapdur=0.082528s rto=225ms
+[01:18:21] ===== strategy=default rep=3 (SNAPFLAGS='') =====
+[01:18:50] leader=node3(4005) snaps_before=2 wal0=0MB
+[01:19:47] default rep3 done: snaps=-1 wal_peak=14MB snapdur=0.055091s rto=228ms
+[01:19:47] ===== strategy=high rep=3 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:20:16] leader=node1(4001) snaps_before=1 wal0=0MB
+[01:21:14] high rep3 done: snaps=0 wal_peak=82MB snapdur=0.135131s rto=116ms
+[01:21:14] ===== strategy=default rep=4 (SNAPFLAGS='') =====
+[01:21:43] leader=node1(4001) snaps_before=2 wal0=0MB
+[01:22:40] default rep4 done: snaps=1 wal_peak=16MB snapdur=0.050902s rto=115ms
+[01:22:40] ===== strategy=high rep=4 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:23:09] leader=node1(4001) snaps_before=1 wal0=0MB
+[01:24:08] high rep4 done: snaps=0 wal_peak=83MB snapdur=0.272732s rto=648ms
+[01:24:08] ===== strategy=dynamic rep=4 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:24:37] leader=node1(4001) snaps_before=2 wal0=0MB
+[01:25:41] dynamic rep4 done: snaps=1 wal_peak=18MB snapdur=0.085954s rto=117ms
+[01:25:41] ===== strategy=high rep=5 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:26:10] leader=node1(4001) snaps_before=1 wal0=0MB
+[01:27:08] high rep5 done: snaps=0 wal_peak=79MB snapdur=0.201225s rto=116ms
+[01:27:08] ===== strategy=dynamic rep=5 (SNAPFLAGS='-raft-snap 1000000000 -raft-snap-wal-size 0') =====
+[01:27:37] leader=node1(4001) snaps_before=2 wal0=0MB
+[01:28:42] dynamic rep5 done: snaps=1 wal_peak=22MB snapdur=0.072243s rto=116ms
+[01:28:42] ===== strategy=default rep=5 (SNAPFLAGS='') =====
+[01:29:10] leader=node2(4003) snaps_before=3 wal0=0MB
+[01:30:08] default rep5 done: snaps=-2 wal_peak=15MB snapdur=0.043428s rto=222ms
+[01:30:08] ===== C 实验完成，快速汇总 =====

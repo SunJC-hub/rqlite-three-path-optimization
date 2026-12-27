@@ -1,0 +1,55 @@
+{
+  "views": [
+    {
+      "version": "原始版本",
+      "concurrency": 8,
+      "groups": [
+        "leader",
+        "native-rr",
+        "native-rr-fault",
+        "native-rr-lag",
+        "router-orig",
+        "router-orig-fault",
+        "router-orig-lag"
+      ],
+      "runs": 35
+    },
+    {
+      "version": "原始版本",
+      "concurrency": 32,
+      "groups": [
+        "native-rr-base-c32",
+        "native-rr-lag-c32",
+        "router-orig-base-c32",
+        "router-orig-lag-c32"
+      ],
+      "runs": 20
+    },
+    {
+      "version": "优化版本",
+      "concurrency": 8,
+      "groups": [
+        "leader",
+        "native-rr",
+        "native-rr-fault",
+        "native-rr-lag",
+        "router-opt",
+        "router-opt-fault",
+        "router-opt-lag"
+      ],
+      "runs": 35
+    },
+    {
+      "version": "优化版本",
+      "concurrency": 32,
+      "groups": [
+        "native-rr-base-c32",
+        "native-rr-lag-c32",
+        "router-opt-base-c32",
+        "router-opt-lag-c32"
+      ],
+      "runs": 20
+    }
+  ],
+  "total_png": 24
+}

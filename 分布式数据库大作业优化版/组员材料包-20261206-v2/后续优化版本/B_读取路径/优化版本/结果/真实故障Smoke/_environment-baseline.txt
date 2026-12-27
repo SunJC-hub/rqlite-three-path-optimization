@@ -1,0 +1,34 @@
+环境基线说明（2026-12-27 04:20–04:45 +08:00，与本次 smoke 同一 WSL 会话）
+
+1) 磁盘/文件系统
+   - 当前 WSL 的 /data 落在 ext4（/dev/sdd，非原正式实验的 SSD VHD）；实测 fsync 中位约 50 ms。
+   - 用 /data 做首轮 sigstop 试跑时写吞吐仅 ~35 stmt/s、读 QPS 被拖垮，因此 smoke 改用 /dev/shm/rqlite-b-smoke（tmpfs）。
+   - 这是 smoke 的权宜环境；正式数据仍来自原 SSD/VHD 实验，不能与 smoke 的绝对 QPS 混比。
+
+2) 同一环境的原生基线（无 B 代理，同一 tmpfs 20k orders，10s 测量 + 2s 预热；两次测量显示环境剧烈波动）
+   a) 04:20（环境噪声高峰）：
+      native-rr（直连 4007,4009，c=8，level=none，freshness=1s）：
+        QPS=2700.4  p50=0.612 ms  p99=47.032 ms  max=110.945 ms  errors=0
+      leader weak（直连 4001，c=8）：
+        QPS=2587.4  p50=0.593 ms  p99=53.479 ms  max=161.117 ms  errors=0
+   b) 04:44（smoke 之后，环境恢复一些）：
+      native-rr：QPS=14496.9  p50=0.429 ms  p99=2.260 ms  max=13.501 ms  errors=0
+      leader weak：QPS=13329.2 p50=0.429 ms p99=2.752 ms max=21.144 ms  errors=0
+   对比原正式 5 轮：native-rr QPS=20535.5，p50=0.314 ms，p99=1.336 ms。
+   同一会话内原生基线可相差 5 倍以上；即使恢复后仍只有正式的约 71%。
+   因此本次 smoke 只把「错误计数、回退/冷却计数、语义响应、超时是否发生」作为证据；
+   不把 smoke 的 QPS/p99 写进正式优化结论，也不与 5 轮正式表直接比较。
+
+3) 可比较的路径级事实（不受绝对吞吐缩放影响）
+   - SIGSTOP r2：router stats 精确记录 8 次 replica_timeouts → 8 次 successful_fallbacks；
+     read.max=253.3 ms（= 250 ms 副本 deadline + Leader 重试耗时），与原正式 260.5/258.1 ms 的路径一致。
+   - SIGSTOP r1：注入窗口内没有在途读命中（errors=0，timeouts=0）；整轮 cooldown_entries=14 来自探测失败。
+     计数无法区分“注入前已被冷却”还是“恰好没有在途读”；该轮只用于证明 0 错误与恢复，不用于证明 250 ms 超时；r2 才走超时回退。
+   - 分区场景中，preP0 与 candidate 面对同一个真实 `HTTP 200 {"error":"stale read"}`：
+     preP0 客户端错误 42,859/100,884（42.5%）；candidate 0/91,797，且 replica_semantic_errors=15。
+   - 运行中 kill -9：两轮客户端错误均为 0；两轮 router 均为 errors=8/fallbacks=8/successful_fallbacks=8，
+     证明在途/连接断开确实走到了回退路径。
+
+4) 复现命令
+   - 上述原生基线由临时探针脚本 probe_native_perf.sh 测得（未随包交付；逻辑同 rqload 直连 4007,4009）。
+   - 正式流程见 ../../脚本/使用说明.md 与 ../../运行脚本/01_run_all.sh。

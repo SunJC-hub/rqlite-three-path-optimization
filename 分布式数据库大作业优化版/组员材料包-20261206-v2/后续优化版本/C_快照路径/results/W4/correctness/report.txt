@@ -1,0 +1,23 @@
+PASS	A1.consistent-checksum	consistency orders: 4001=[32688,3407747075667,3138048] 4003=[32688,3407747075667,3138048] 4005=[32688,3407747075667,3138048]
+PASS	A1.integrity-check	4001	ok;4003	ok;4005	ok;4007	ok;4009	ok;
+PASS	A1.no-lost-acknowledged-writes	statements=32672 errors=90771 before=0 after=32688 delta=32688 missing=-16 extra=16
+PASS	A1.post-failover-writes-accepted	load2 statements=12824 errors=0
+PASS	A1.failover-elected	new leader port=4005
+PASS	A2.consistent-checksum	consistency orders: 4001=[63520,7108062397195,6097920] 4003=[63520,7108062397195,6097920] 4005=[63520,7108062397195,6097920]
+PASS	A2.no-lost-acknowledged-writes	statements=30832 errors=0 before=32688 after=63520 delta=30832 missing=0 extra=0
+PASS	A2.zero-client-errors	errors=0 statements=30832
+PASS	C1.killed-during-snapshot	newdir=2-731-1796487247625.tmp meta_absent_at_kill=1
+PASS	C1.consistent-checksum	consistency orders: 4001=[121872,4454419542792,11699712] 4003=[121872,4454419542792,11699712] 4005=[121872,4454419542792,11699712]
+PASS	C1.integrity-check	4001	ok;4003	ok;4005	ok;4007	ok;4009	ok;
+PASS	C1.no-lost-acknowledged-writes	statements=21856 errors=57268 before=100000 after=121872 delta=21872 missing=-16 extra=16
+PASS	C1.snapshot-restore-function	[snapshot-store] 2026/12/06 00:14:46 store initialized using /data/rqlite-course/node.1/wsnapshots
+PASS	C1.restore-rowcount-match	source=121872 restored=121872
+PASS	C1.restore-integrity	integrity=ok
+PASS	C1.snapshot-created	snapshots 1 -> 2
+PASS	C2.consistent-checksum-after-restart	identical=consistency orders: 4001=[121872,4454419542792,11699712] 4003=[121872,4454419542792,11699712] 4005=[121872,4454419542792,11699712]
+PASS	C2.rowcount-unchanged	before=[121872,4454419542792,11699712] after=[121872,4454419542792,11699712]
+PASS	C2.integrity-check	4001	ok;4003	ok;4005	ok;4007	ok;4009	ok;
+PASS	C2.snapshot-restore-after-restart	[snapshot-store] 2026/12/06 00:15:26 store initialized using /data/rqlite-course/node.1/wsnapshots; integrity=ok
+==============================================
+SUMMARY pass=20 fail=0
+==============================================

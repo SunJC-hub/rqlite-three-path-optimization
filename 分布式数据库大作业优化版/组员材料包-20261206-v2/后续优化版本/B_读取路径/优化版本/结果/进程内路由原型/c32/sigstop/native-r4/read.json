@@ -1,0 +1,38 @@
+{
+  "label": "native-c32",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:4007",
+    "http://127.0.0.1:4009"
+  ],
+  "concurrency": 32,
+  "batch": 1,
+  "duration_sec": 8.126,
+  "requests": 49020,
+  "errors": 7,
+  "statements": 49013,
+  "requests_per_sec": 6032.752,
+  "statements_per_sec": 6031.891,
+  "latency": {
+    "count": 49020,
+    "mean_us": 5295.68,
+    "p50_us": 1258,
+    "p90_us": 4790,
+    "p95_us": 6133,
+    "p99_us": 9061,
+    "p999_us": 14627,
+    "min_us": 123,
+    "max_us": 5048148
+  },
+  "start": "2026-12-27T19:31:26.354752788+08:00",
+  "end": "2026-12-27T19:31:36.480397327+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "10.126",
+    "transaction": "false",
+    "warmup": "2s"
+  }
+}

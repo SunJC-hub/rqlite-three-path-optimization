@@ -1,0 +1,157 @@
+[17:31:20] ===== rep 1: fresh cluster + preload 20k orders =====
+[17:31:30] run leader rep=1 read_addr=127.0.0.1:4001 level=weak fault=0 lagmid=0 variant=none
+[17:31:50] leader rep1 done: {"qps":20507.106,"p50":289,"p99":1320,"errs":0,"reqs":369150} cpu=449.67%
+[17:31:51] run native-rr rep=1 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=0 variant=none
+[17:32:11] native-rr rep1 done: {"qps":22689.062,"p50":287,"p99":1192,"errs":0,"reqs":408411} cpu=31.60%
+[17:32:16] run router-orig rep=1 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=orig
+[17:32:37] router-orig rep1 done: {"qps":12987.195,"p50":542,"p99":1573,"errs":0,"reqs":233789} cpu=25.40%
+[17:32:40] run router-opt rep=1 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=opt
+[17:33:01] router-opt rep1 done: {"qps":13452.6,"p50":526,"p99":1512,"errs":0,"reqs":242168} cpu=33.07%
+[17:33:03] kill -9 node4 for fault scenario
+[17:33:05] run native-rr-fault rep=1 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=4 lagmid=0 variant=none
+[17:33:26] native-rr-fault rep1 done: {"qps":30546.216,"p50":192,"p99":1161,"errs":274928,"reqs":549857} cpu=34.87%
+[17:33:26] restart node4 after fault scenario
+[17:33:40] run router-orig-fault rep=1 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=orig
+[17:34:01] router-orig-fault rep1 done: {"qps":11842.301,"p50":585,"p99":1738,"errs":0,"reqs":213176} cpu=33.80%
+[17:34:01] restart node4 after fault scenario
+[17:34:14] run router-opt-fault rep=1 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=opt
+[17:34:35] router-opt-fault rep1 done: {"qps":10985.341,"p50":619,"p99":1982,"errs":0,"reqs":197745} cpu=35.47%
+[17:34:35] restart node4 after fault scenario
+[17:34:46] run native-rr-lag rep=1 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=1 variant=none
+[17:34:51] SIGSTOP node4 for 5s (lag injection)
+[17:34:56] SIGCONT node4
+[17:35:06] native-rr-lag rep1 done: {"qps":15356.722,"p50":301,"p99":1311,"errs":1,"reqs":276428} cpu=34.98%
+[17:35:09] run router-orig-lag rep=1 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=orig
+[17:35:14] SIGSTOP node4 for 5s (lag injection)
+[17:35:19] SIGCONT node4
+[17:35:29] router-orig-lag rep1 done: {"qps":8487.32,"p50":597,"p99":1760,"errs":0,"reqs":152782} cpu=36.27%
+[17:35:33] run router-opt-lag rep=1 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=opt
+[17:35:38] SIGSTOP node4 for 5s (lag injection)
+[17:35:43] SIGCONT node4
+[17:35:53] router-opt-lag rep1 done: {"qps":11459.267,"p50":595,"p99":1818,"errs":0,"reqs":206274} cpu=36.07%
+[17:35:54] ===== rep 2: fresh cluster + preload 20k orders =====
+[17:36:04] run leader rep=2 read_addr=127.0.0.1:4001 level=weak fault=0 lagmid=0 variant=none
+[17:36:24] leader rep2 done: {"qps":18670.747,"p50":310,"p99":1487,"errs":0,"reqs":336088} cpu=452.60%
+[17:36:26] run native-rr rep=2 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=0 variant=none
+[17:36:46] native-rr rep2 done: {"qps":20609.251,"p50":313,"p99":1333,"errs":0,"reqs":370978} cpu=34.84%
+[17:36:50] run router-orig rep=2 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=orig
+[17:37:10] router-orig rep2 done: {"qps":11187.43,"p50":624,"p99":1874,"errs":0,"reqs":201387} cpu=35.13%
+[17:37:14] run router-opt rep=2 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=opt
+[17:37:33] router-opt rep2 done: {"qps":10872.755,"p50":644,"p99":1924,"errs":0,"reqs":195727} cpu=35.18%
+[17:37:34] kill -9 node4 for fault scenario
+[17:37:36] run native-rr-fault rep=2 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=4 lagmid=0 variant=none
+[17:37:56] native-rr-fault rep2 done: {"qps":25925.119,"p50":224,"p99":1392,"errs":233332,"reqs":466669} cpu=36.13%
+[17:37:56] restart node4 after fault scenario
+[17:38:10] run router-orig-fault rep=2 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=orig
+[17:38:30] router-orig-fault rep2 done: {"qps":10965.795,"p50":624,"p99":1928,"errs":0,"reqs":197398} cpu=35.71%
+[17:38:30] restart node4 after fault scenario
+[17:38:44] run router-opt-fault rep=2 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=opt
+[17:39:05] router-opt-fault rep2 done: {"qps":11258.342,"p50":608,"p99":1886,"errs":0,"reqs":202666} cpu=36.27%
+[17:39:05] restart node4 after fault scenario
+[17:39:16] run native-rr-lag rep=2 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=1 variant=none
+[17:39:21] SIGSTOP node4 for 5s (lag injection)
+[17:39:26] SIGCONT node4
+[17:39:36] native-rr-lag rep2 done: {"qps":15137.205,"p50":305,"p99":1325,"errs":0,"reqs":272490} cpu=35.91%
+[17:39:39] run router-orig-lag rep=2 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=orig
+[17:39:44] SIGSTOP node4 for 5s (lag injection)
+[17:39:49] SIGCONT node4
+[17:39:59] router-orig-lag rep2 done: {"qps":7966.922,"p50":631,"p99":1912,"errs":0,"reqs":143415} cpu=36.24%
+[17:40:02] run router-opt-lag rep=2 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=opt
+[17:40:07] SIGSTOP node4 for 5s (lag injection)
+[17:40:11] SIGCONT node4
+[17:40:22] router-opt-lag rep2 done: {"qps":10624.833,"p50":643,"p99":1952,"errs":0,"reqs":191257} cpu=36.13%
+[17:40:22] ===== rep 3: fresh cluster + preload 20k orders =====
+[17:40:32] run leader rep=3 read_addr=127.0.0.1:4001 level=weak fault=0 lagmid=0 variant=none
+[17:40:52] leader rep3 done: {"qps":18402.104,"p50":314,"p99":1515,"errs":0,"reqs":331249} cpu=453.40%
+[17:40:53] run native-rr rep=3 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=0 variant=none
+[17:41:14] native-rr rep3 done: {"qps":20222.408,"p50":319,"p99":1363,"errs":0,"reqs":364029} cpu=34.60%
+[17:41:16] run router-orig rep=3 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=orig
+[17:41:36] router-orig rep3 done: {"qps":10747.659,"p50":652,"p99":1937,"errs":0,"reqs":193477} cpu=34.78%
+[17:41:39] run router-opt rep=3 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=opt
+[17:41:59] router-opt rep3 done: {"qps":10925.354,"p50":643,"p99":1903,"errs":0,"reqs":196680} cpu=35.24%
+[17:41:59] kill -9 node4 for fault scenario
+[17:42:02] run native-rr-fault rep=3 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=4 lagmid=0 variant=none
+[17:42:21] native-rr-fault rep3 done: {"qps":25919.086,"p50":224,"p99":1395,"errs":233273,"reqs":466550} cpu=36.07%
+[17:42:21] restart node4 after fault scenario
+[17:42:36] run router-orig-fault rep=3 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=orig
+[17:42:56] router-orig-fault rep3 done: {"qps":11034.967,"p50":618,"p99":1932,"errs":0,"reqs":198639} cpu=36.33%
+[17:42:56] restart node4 after fault scenario
+[17:43:11] run router-opt-fault rep=3 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=opt
+[17:43:31] router-opt-fault rep3 done: {"qps":11151.31,"p50":611,"p99":1914,"errs":0,"reqs":200750} cpu=35.87%
+[17:43:31] restart node4 after fault scenario
+[17:43:43] run native-rr-lag rep=3 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=1 variant=none
+[17:43:48] SIGSTOP node4 for 5s (lag injection)
+[17:43:53] SIGCONT node4
+[17:44:03] native-rr-lag rep3 done: {"qps":15081.939,"p50":306,"p99":1341,"errs":1,"reqs":271486} cpu=35.80%
+[17:44:07] run router-orig-lag rep=3 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=orig
+[17:44:12] SIGSTOP node4 for 5s (lag injection)
+[17:44:17] SIGCONT node4
+[17:44:27] router-orig-lag rep3 done: {"qps":8534.644,"p50":593,"p99":1779,"errs":0,"reqs":153631} cpu=38.80%
+[17:44:30] run router-opt-lag rep=3 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=opt
+[17:44:35] SIGSTOP node4 for 5s (lag injection)
+[17:44:40] SIGCONT node4
+[17:44:50] router-opt-lag rep3 done: {"qps":10825.25,"p50":628,"p99":1933,"errs":0,"reqs":194872} cpu=36.07%
+[17:44:51] ===== rep 4: fresh cluster + preload 20k orders =====
+[17:45:00] run leader rep=4 read_addr=127.0.0.1:4001 level=weak fault=0 lagmid=0 variant=none
+[17:45:20] leader rep4 done: {"qps":18526.333,"p50":313,"p99":1501,"errs":0,"reqs":333493} cpu=453.00%
+[17:45:22] run native-rr rep=4 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=0 variant=none
+[17:45:42] native-rr rep4 done: {"qps":20535.659,"p50":314,"p99":1336,"errs":0,"reqs":369659} cpu=34.93%
+[17:45:47] run router-orig rep=4 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=orig
+[17:46:07] router-orig rep4 done: {"qps":11068.032,"p50":634,"p99":1890,"errs":0,"reqs":199239} cpu=34.80%
+[17:46:10] run router-opt rep=4 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=opt
+[17:46:30] router-opt rep4 done: {"qps":11154.779,"p50":628,"p99":1874,"errs":0,"reqs":200795} cpu=35.73%
+[17:46:31] kill -9 node4 for fault scenario
+[17:46:33] run native-rr-fault rep=4 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=4 lagmid=0 variant=none
+[17:46:53] native-rr-fault rep4 done: {"qps":26521.361,"p50":219,"p99":1372,"errs":238705,"reqs":477409} cpu=37.13%
+[17:46:53] restart node4 after fault scenario
+[17:47:08] run router-orig-fault rep=4 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=orig
+[17:47:28] router-orig-fault rep4 done: {"qps":11048.271,"p50":618,"p99":1938,"errs":0,"reqs":198877} cpu=35.93%
+[17:47:28] restart node4 after fault scenario
+[17:47:42] run router-opt-fault rep=4 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=opt
+[17:48:02] router-opt-fault rep4 done: {"qps":11288.511,"p50":607,"p99":1876,"errs":0,"reqs":203204} cpu=36.07%
+[17:48:02] restart node4 after fault scenario
+[17:48:14] run native-rr-lag rep=4 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=1 variant=none
+[17:48:19] SIGSTOP node4 for 5s (lag injection)
+[17:48:24] SIGCONT node4
+[17:48:34] native-rr-lag rep4 done: {"qps":15102.495,"p50":307,"p99":1331,"errs":2,"reqs":271856} cpu=36.78%
+[17:48:37] run router-orig-lag rep=4 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=orig
+[17:48:42] SIGSTOP node4 for 5s (lag injection)
+[17:48:47] SIGCONT node4
+[17:48:57] router-orig-lag rep4 done: {"qps":8272.107,"p50":610,"p99":1813,"errs":0,"reqs":148908} cpu=36.80%
+[17:49:00] run router-opt-lag rep=4 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=opt
+[17:49:05] SIGSTOP node4 for 5s (lag injection)
+[17:49:10] SIGCONT node4
+[17:49:20] router-opt-lag rep4 done: {"qps":10804.434,"p50":630,"p99":1938,"errs":0,"reqs":194494} cpu=35.73%
+[17:49:20] ===== rep 5: fresh cluster + preload 20k orders =====
+[17:49:30] run leader rep=5 read_addr=127.0.0.1:4001 level=weak fault=0 lagmid=0 variant=none
+[17:49:50] leader rep5 done: {"qps":18037.392,"p50":321,"p99":1540,"errs":0,"reqs":324687} cpu=447.80%
+[17:49:52] run native-rr rep=5 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=0 variant=none
+[17:50:12] native-rr rep5 done: {"qps":19987.867,"p50":323,"p99":1368,"errs":0,"reqs":359806} cpu=34.60%
+[17:50:17] run router-orig rep=5 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=orig
+[17:50:37] router-orig rep5 done: {"qps":11406.52,"p50":614,"p99":1828,"errs":0,"reqs":205329} cpu=35.47%
+[17:50:41] run router-opt rep=5 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=0 variant=opt
+[17:51:01] router-opt rep5 done: {"qps":10931.807,"p50":641,"p99":1914,"errs":0,"reqs":196782} cpu=34.27%
+[17:51:01] kill -9 node4 for fault scenario
+[17:51:03] run native-rr-fault rep=5 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=4 lagmid=0 variant=none
+[17:51:23] native-rr-fault rep5 done: {"qps":25056.89,"p50":230,"p99":1464,"errs":225523,"reqs":451048} cpu=36.33%
+[17:51:23] restart node4 after fault scenario
+[17:51:38] run router-orig-fault rep=5 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=orig
+[17:51:58] router-orig-fault rep5 done: {"qps":11015.472,"p50":621,"p99":1927,"errs":0,"reqs":198304} cpu=35.60%
+[17:51:58] restart node4 after fault scenario
+[17:52:12] run router-opt-fault rep=5 read_addr=127.0.0.1:5001 level=none fault=4 lagmid=0 variant=opt
+[17:52:32] router-opt-fault rep5 done: {"qps":10951.95,"p50":624,"p99":1954,"errs":0,"reqs":197155} cpu=35.67%
+[17:52:32] restart node4 after fault scenario
+[17:52:44] run native-rr-lag rep=5 read_addr=127.0.0.1:4007,127.0.0.1:4009 level=none fault=0 lagmid=1 variant=none
+[17:52:49] SIGSTOP node4 for 5s (lag injection)
+[17:52:54] SIGCONT node4
+[17:53:04] native-rr-lag rep5 done: {"qps":15043.913,"p50":307,"p99":1334,"errs":3,"reqs":270795} cpu=36.00%
+[17:53:07] run router-orig-lag rep=5 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=orig
+[17:53:12] SIGSTOP node4 for 5s (lag injection)
+[17:53:17] SIGCONT node4
+[17:53:27] router-orig-lag rep5 done: {"qps":8169.468,"p50":617,"p99":1863,"errs":1,"reqs":147060} cpu=36.33%
+[17:53:30] run router-opt-lag rep=5 read_addr=127.0.0.1:5001 level=none fault=0 lagmid=1 variant=opt
+[17:53:35] SIGSTOP node4 for 5s (lag injection)
+[17:53:40] SIGCONT node4
+[17:53:50] router-opt-lag rep5 done: {"qps":10763.887,"p50":633,"p99":1931,"errs":0,"reqs":193763} cpu=35.93%
+[17:53:50] ===== B 正式实验完成，快速汇总 =====
+[17:53:51] B_FORMAL_DONE -> /mnt/d/rqlite-work/b-formal

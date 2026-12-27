@@ -1,0 +1,4 @@
+{
+  "injection": "kill -9 node4 at 5s",
+  "kill_at_ms": 5015
+}

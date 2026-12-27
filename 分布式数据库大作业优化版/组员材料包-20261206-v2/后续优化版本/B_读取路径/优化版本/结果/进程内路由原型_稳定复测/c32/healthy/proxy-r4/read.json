@@ -1,0 +1,37 @@
+{
+  "label": "proxy-c32",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:5001"
+  ],
+  "concurrency": 32,
+  "batch": 1,
+  "duration_sec": 18.007,
+  "requests": 188722,
+  "errors": 0,
+  "statements": 188722,
+  "requests_per_sec": 10480.603,
+  "statements_per_sec": 10480.603,
+  "latency": {
+    "count": 188722,
+    "mean_us": 3051.94,
+    "p50_us": 2362,
+    "p90_us": 6200,
+    "p95_us": 7626,
+    "p99_us": 10678,
+    "p999_us": 14751,
+    "min_us": 227,
+    "max_us": 30241
+  },
+  "start": "2026-12-27T20:29:35.405813684+08:00",
+  "end": "2026-12-27T20:29:55.412601683+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "20.007",
+    "transaction": "false",
+    "warmup": "2s"
+  }
+}

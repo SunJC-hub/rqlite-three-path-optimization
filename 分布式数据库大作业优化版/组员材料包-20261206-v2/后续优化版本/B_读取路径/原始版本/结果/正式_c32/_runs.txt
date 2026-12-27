@@ -1,0 +1,97 @@
+[18:27:16] ===== rep 1: fresh cluster + preload 20k orders =====
+[18:27:26] run native-rr-base-c32 rep=1 addr=127.0.0.1:4007,127.0.0.1:4009 inject=0 c=32 variant=none
+[18:27:46] native-rr-base-c32 rep1 done: {"qps":24987.296,"p50":776,"p99":6337,"p999":9078,"max":16707,"errs":0,"reqs":449829} lcpu=26.18% rcpu=NA%
+[18:27:51] run router-orig-base-c32 rep=1 addr=127.0.0.1:5001 inject=0 c=32 variant=orig
+[18:28:11] router-orig-base-c32 rep1 done: {"qps":15114.377,"p50":1681,"p99":7502,"p999":10503,"max":17910,"errs":0,"reqs":272098} lcpu=31.60% rcpu=229.27%
+[18:28:15] run router-opt-base-c32 rep=1 addr=127.0.0.1:5001 inject=0 c=32 variant=opt
+[18:28:36] router-opt-base-c32 rep1 done: {"qps":16137.273,"p50":1589,"p99":6902,"p999":10028,"max":19184,"errs":0,"reqs":290514} lcpu=31.67% rcpu=237.11%
+[18:28:39] run native-rr-lag-c32 rep=1 addr=127.0.0.1:4007,127.0.0.1:4009 inject=1 c=32 variant=none
+[18:28:44] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:28:49] SIGCONT node4 (recovery + cooldown window)
+[18:28:59] native-rr-lag-c32 rep1 done: {"qps":17483.352,"p50":797,"p99":6551,"p999":9767,"max":5014378,"errs":0,"reqs":314746} lcpu=33.11% rcpu=NA%
+[18:29:03] run router-orig-lag-c32 rep=1 addr=127.0.0.1:5001 inject=1 c=32 variant=orig
+[18:29:08] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:29:13] SIGCONT node4 (recovery + cooldown window)
+[18:29:23] router-orig-lag-c32 rep1 done: {"qps":11233.823,"p50":1651,"p99":7161,"p999":10571,"max":5015963,"errs":0,"reqs":202232} lcpu=34.40% rcpu=152.73%
+[18:29:27] run router-opt-lag-c32 rep=1 addr=127.0.0.1:5001 inject=1 c=32 variant=opt
+[18:29:32] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:29:37] SIGCONT node4 (recovery + cooldown window)
+[18:29:48] router-opt-lag-c32 rep1 done: {"qps":12047.666,"p50":1981,"p99":9669,"p999":13763,"max":261081,"errs":0,"reqs":216904} lcpu=33.73% rcpu=209.27%
+[18:29:49] ===== rep 2: fresh cluster + preload 20k orders =====
+[18:29:59] run native-rr-base-c32 rep=2 addr=127.0.0.1:4007,127.0.0.1:4009 inject=0 c=32 variant=none
+[18:30:19] native-rr-base-c32 rep2 done: {"qps":27711.521,"p50":720,"p99":5514,"p999":7683,"max":15630,"errs":0,"reqs":498853} lcpu=24.72% rcpu=NA%
+[18:30:25] run router-orig-base-c32 rep=2 addr=127.0.0.1:5001 inject=0 c=32 variant=orig
+[18:30:45] router-orig-base-c32 rep2 done: {"qps":17626.861,"p50":1475,"p99":6142,"p999":8772,"max":14715,"errs":0,"reqs":317332} lcpu=30.47% rcpu=236.40%
+[18:30:50] run router-opt-base-c32 rep=2 addr=127.0.0.1:5001 inject=0 c=32 variant=opt
+[18:31:10] router-opt-base-c32 rep2 done: {"qps":17724.014,"p50":1460,"p99":6118,"p999":8776,"max":15764,"errs":0,"reqs":319071} lcpu=25.05% rcpu=238.93%
+[18:31:13] run native-rr-lag-c32 rep=2 addr=127.0.0.1:4007,127.0.0.1:4009 inject=1 c=32 variant=none
+[18:31:18] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:31:23] SIGCONT node4 (recovery + cooldown window)
+[18:31:34] native-rr-lag-c32 rep2 done: {"qps":19560.327,"p50":718,"p99":5698,"p999":8274,"max":5008841,"errs":15,"reqs":352117} lcpu=30.45% rcpu=NA%
+[18:31:37] run router-orig-lag-c32 rep=2 addr=127.0.0.1:5001 inject=1 c=32 variant=orig
+[18:31:42] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:31:47] SIGCONT node4 (recovery + cooldown window)
+[18:31:58] router-orig-lag-c32 rep2 done: {"qps":12120.344,"p50":1542,"p99":6522,"p999":9432,"max":5015868,"errs":1,"reqs":218195} lcpu=33.87% rcpu=155.56%
+[18:32:02] run router-opt-lag-c32 rep=2 addr=127.0.0.1:5001 inject=1 c=32 variant=opt
+[18:32:07] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:32:12] SIGCONT node4 (recovery + cooldown window)
+[18:32:23] router-opt-lag-c32 rep2 done: {"qps":15704.515,"p50":1554,"p99":7196,"p999":9973,"max":263270,"errs":0,"reqs":282714} lcpu=31.00% rcpu=214.32%
+[18:32:25] ===== rep 3: fresh cluster + preload 20k orders =====
+[18:32:34] run native-rr-base-c32 rep=3 addr=127.0.0.1:4007,127.0.0.1:4009 inject=0 c=32 variant=none
+[18:32:55] native-rr-base-c32 rep3 done: {"qps":28695.102,"p50":691,"p99":5395,"p999":7492,"max":12567,"errs":0,"reqs":516559} lcpu=25.40% rcpu=NA%
+[18:32:59] run router-orig-base-c32 rep=3 addr=127.0.0.1:5001 inject=0 c=32 variant=orig
+[18:33:20] router-orig-base-c32 rep3 done: {"qps":17314.704,"p50":1496,"p99":6203,"p999":8472,"max":13796,"errs":0,"reqs":311702} lcpu=30.58% rcpu=232.05%
+[18:33:24] run router-opt-base-c32 rep=3 addr=127.0.0.1:5001 inject=0 c=32 variant=opt
+[18:33:44] router-opt-base-c32 rep3 done: {"qps":17096.001,"p50":1505,"p99":6378,"p999":9007,"max":13861,"errs":0,"reqs":307780} lcpu=31.00% rcpu=232.13%
+[18:33:47] run native-rr-lag-c32 rep=3 addr=127.0.0.1:4007,127.0.0.1:4009 inject=1 c=32 variant=none
+[18:33:52] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:33:57] SIGCONT node4 (recovery + cooldown window)
+[18:34:07] native-rr-lag-c32 rep3 done: {"qps":18746.412,"p50":753,"p99":5947,"p999":8614,"max":5013338,"errs":0,"reqs":337484} lcpu=32.87% rcpu=NA%
+[18:34:11] run router-orig-lag-c32 rep=3 addr=127.0.0.1:5001 inject=1 c=32 variant=orig
+[18:34:16] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:34:21] SIGCONT node4 (recovery + cooldown window)
+[18:34:31] router-orig-lag-c32 rep3 done: {"qps":12497.975,"p50":1529,"p99":6062,"p999":8916,"max":5011651,"errs":2,"reqs":224994} lcpu=33.87% rcpu=156.40%
+[18:34:35] run router-opt-lag-c32 rep=3 addr=127.0.0.1:5001 inject=1 c=32 variant=opt
+[18:34:40] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:34:45] SIGCONT node4 (recovery + cooldown window)
+[18:34:56] router-opt-lag-c32 rep3 done: {"qps":15776.527,"p50":1544,"p99":7092,"p999":9516,"max":257172,"errs":0,"reqs":284015} lcpu=30.67% rcpu=212.07%
+[18:34:57] ===== rep 4: fresh cluster + preload 20k orders =====
+[18:35:07] run native-rr-base-c32 rep=4 addr=127.0.0.1:4007,127.0.0.1:4009 inject=0 c=32 variant=none
+[18:35:27] native-rr-base-c32 rep4 done: {"qps":28302.713,"p50":714,"p99":5378,"p999":7663,"max":16126,"errs":0,"reqs":509526} lcpu=25.20% rcpu=NA%
+[18:35:31] run router-orig-base-c32 rep=4 addr=127.0.0.1:5001 inject=0 c=32 variant=orig
+[18:35:52] router-orig-base-c32 rep4 done: {"qps":16862.022,"p50":1532,"p99":6452,"p999":9133,"max":16949,"errs":0,"reqs":303572} lcpu=30.60% rcpu=233.20%
+[18:35:55] run router-opt-base-c32 rep=4 addr=127.0.0.1:5001 inject=0 c=32 variant=opt
+[18:36:16] router-opt-base-c32 rep4 done: {"qps":17743.47,"p50":1464,"p99":5965,"p999":8443,"max":16733,"errs":0,"reqs":319449} lcpu=30.73% rcpu=237.80%
+[18:36:19] run native-rr-lag-c32 rep=4 addr=127.0.0.1:4007,127.0.0.1:4009 inject=1 c=32 variant=none
+[18:36:24] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:36:29] SIGCONT node4 (recovery + cooldown window)
+[18:36:39] native-rr-lag-c32 rep4 done: {"qps":18742.63,"p50":751,"p99":6035,"p999":8993,"max":5011375,"errs":8,"reqs":337438} lcpu=32.51% rcpu=NA%
+[18:36:43] run router-orig-lag-c32 rep=4 addr=127.0.0.1:5001 inject=1 c=32 variant=orig
+[18:36:48] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:36:53] SIGCONT node4 (recovery + cooldown window)
+[18:37:03] router-orig-lag-c32 rep4 done: {"qps":12390.824,"p50":1525,"p99":6232,"p999":8864,"max":5016034,"errs":3,"reqs":223070} lcpu=33.87% rcpu=154.93%
+[18:37:07] run router-opt-lag-c32 rep=4 addr=127.0.0.1:5001 inject=1 c=32 variant=opt
+[18:37:12] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:37:17] SIGCONT node4 (recovery + cooldown window)
+[18:37:27] router-opt-lag-c32 rep4 done: {"qps":16099.45,"p50":1500,"p99":6996,"p999":9438,"max":254818,"errs":0,"reqs":289832} lcpu=31.47% rcpu=216.60%
+[18:37:31] ===== rep 5: fresh cluster + preload 20k orders =====
+[18:37:41] run native-rr-base-c32 rep=5 addr=127.0.0.1:4007,127.0.0.1:4009 inject=0 c=32 variant=none
+[18:38:01] native-rr-base-c32 rep5 done: {"qps":28100.204,"p50":706,"p99":5485,"p999":7643,"max":13103,"errs":0,"reqs":505841} lcpu=24.65% rcpu=NA%
+[18:38:05] run router-orig-base-c32 rep=5 addr=127.0.0.1:5001 inject=0 c=32 variant=orig
+[18:38:26] router-orig-base-c32 rep5 done: {"qps":17826.823,"p50":1474,"p99":5861,"p999":8327,"max":17187,"errs":0,"reqs":320924} lcpu=30.67% rcpu=237.87%
+[18:38:30] run router-opt-base-c32 rep=5 addr=127.0.0.1:5001 inject=0 c=32 variant=opt
+[18:38:50] router-opt-base-c32 rep5 done: {"qps":17486.209,"p50":1472,"p99":6246,"p999":8943,"max":14558,"errs":0,"reqs":314786} lcpu=30.40% rcpu=232.87%
+[18:38:53] run native-rr-lag-c32 rep=5 addr=127.0.0.1:4007,127.0.0.1:4009 inject=1 c=32 variant=none
+[18:38:58] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:39:03] SIGCONT node4 (recovery + cooldown window)
+[18:39:13] native-rr-lag-c32 rep5 done: {"qps":18956.415,"p50":741,"p99":5936,"p999":9089,"max":5005293,"errs":2,"reqs":341251} lcpu=32.67% rcpu=NA%
+[18:39:17] run router-orig-lag-c32 rep=5 addr=127.0.0.1:5001 inject=1 c=32 variant=orig
+[18:39:22] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:39:27] SIGCONT node4 (recovery + cooldown window)
+[18:39:37] router-orig-lag-c32 rep5 done: {"qps":12020.387,"p50":1534,"p99":6726,"p999":9515,"max":5011441,"errs":0,"reqs":216388} lcpu=34.13% rcpu=154.73%
+[18:39:42] run router-opt-lag-c32 rep=5 addr=127.0.0.1:5001 inject=1 c=32 variant=opt
+[18:39:47] SIGSTOP node4 for 5s (lag injection, c=32)
+[18:39:52] SIGCONT node4 (recovery + cooldown window)
+[18:40:03] router-opt-lag-c32 rep5 done: {"qps":15715.373,"p50":1536,"p99":7273,"p999":10182,"max":258123,"errs":0,"reqs":282901} lcpu=30.53% rcpu=212.60%
+[18:40:04] ===== B-lag c32 补充实验完成，快速汇总 =====
+[18:40:05] B_LAG_C32_DONE -> /mnt/d/rqlite-work/b-lag-c32

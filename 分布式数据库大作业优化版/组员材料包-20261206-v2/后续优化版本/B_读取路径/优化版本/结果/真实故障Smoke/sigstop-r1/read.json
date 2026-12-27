@@ -1,0 +1,37 @@
+{
+  "label": "smoke-sigstop",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:5001"
+  ],
+  "concurrency": 8,
+  "batch": 1,
+  "duration_sec": 18.005,
+  "requests": 93854,
+  "errors": 0,
+  "statements": 93854,
+  "requests_per_sec": 5212.785,
+  "statements_per_sec": 5212.785,
+  "latency": {
+    "count": 93854,
+    "mean_us": 1533.32,
+    "p50_us": 1187,
+    "p90_us": 2827,
+    "p95_us": 3680,
+    "p99_us": 5710,
+    "p999_us": 9321,
+    "min_us": 276,
+    "max_us": 35230
+  },
+  "start": "2026-12-27T04:39:41.554860109+08:00",
+  "end": "2026-12-27T04:40:01.559440717+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "20.005",
+    "transaction": "false",
+    "warmup": "2s"
+  }
+}

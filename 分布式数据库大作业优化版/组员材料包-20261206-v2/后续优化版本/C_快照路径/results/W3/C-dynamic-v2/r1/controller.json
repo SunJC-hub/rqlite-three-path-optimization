@@ -1,0 +1,68 @@
+{
+  "leader": "127.0.0.1:4001",
+  "duration_sec": 60.001024452,
+  "events": [
+    {
+      "t_ms": 5000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 513,
+      "wal_mb": 15,
+      "entries_per_sec": 0,
+      "snapshot_duration_ms": 127,
+      "http_code": 200
+    },
+    {
+      "t_ms": 10000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 518,
+      "wal_mb": 16,
+      "entries_per_sec": 0,
+      "snapshot_duration_ms": 84,
+      "http_code": 200
+    },
+    {
+      "t_ms": 21000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 616,
+      "wal_mb": 19,
+      "entries_per_sec": 0,
+      "snapshot_duration_ms": 147,
+      "http_code": 200
+    },
+    {
+      "t_ms": 35000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 852,
+      "wal_mb": 26,
+      "entries_per_sec": 0,
+      "snapshot_duration_ms": 124,
+      "http_code": 200
+    },
+    {
+      "t_ms": 41000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 527,
+      "wal_mb": 16,
+      "entries_per_sec": 0,
+      "snapshot_duration_ms": 157,
+      "http_code": 200
+    },
+    {
+      "t_ms": 52000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 699,
+      "wal_mb": 22,
+      "entries_per_sec": 0,
+      "snapshot_duration_ms": 143,
+      "http_code": 200
+    }
+  ],
+  "soft_entries": 500,
+  "hard_entries": 10000000,
+  "hard_wal_mb": 128,
+  "low_rate_entries_per_sec": 20,
+  "min_interval_ms": 3000,
+  "max_interval_ms": 30000,
+  "final_wal_mb": 10,
+  "final_entries_since_snapshot": 0
+}

@@ -1,0 +1,14 @@
+Linux 6.18.58.1-microsoft-standard-WSL2 (DESKTOP-B99QU0H) 	12/27/26 	_x86_64_	(12 CPU)
+
+19:19:42      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+19:19:43        0      1952  121.00   89.00    0.00   12.00  210.00     8  rqrouter-candid
+19:19:44        0      1952  117.00   95.00    0.00   13.00  212.00     5  rqrouter-candid
+19:19:45        0      1952  109.90   92.08    0.00   11.88  201.98     9  rqrouter-candid
+19:19:46        0      1952  110.00   93.00    0.00   13.00  203.00     8  rqrouter-candid
+19:19:47        0      1952  120.00   82.00    0.00   15.00  202.00     5  rqrouter-candid
+19:19:48        0      1952  123.00   81.00    0.00   13.00  204.00     2  rqrouter-candid
+19:19:49        0      1952  110.00   89.00    0.00   14.00  199.00     9  rqrouter-candid
+19:19:50        0      1952  112.00   90.00    0.00   12.00  202.00     8  rqrouter-candid
+19:19:51        0      1952  118.00   84.00    0.00   12.00  202.00     2  rqrouter-candid
+19:19:52        0      1952  116.00   88.00    0.00   12.00  204.00     6  rqrouter-candid
+Average:        0      1952  115.68   88.31    0.00   12.79  204.00     -  rqrouter-candid

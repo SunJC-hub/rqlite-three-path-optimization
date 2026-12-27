@@ -1,0 +1,37 @@
+{
+  "label": "smoke-partition-preP0",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:5001"
+  ],
+  "concurrency": 8,
+  "batch": 1,
+  "duration_sec": 13.001,
+  "requests": 100884,
+  "errors": 42859,
+  "statements": 58025,
+  "requests_per_sec": 7759.45,
+  "statements_per_sec": 4462.968,
+  "latency": {
+    "count": 100884,
+    "mean_us": 1029.82,
+    "p50_us": 832,
+    "p90_us": 1730,
+    "p95_us": 2211,
+    "p99_us": 3579,
+    "p999_us": 6038,
+    "min_us": 229,
+    "max_us": 20634
+  },
+  "start": "2026-12-27T04:42:03.405819467+08:00",
+  "end": "2026-12-27T04:42:17.407257137+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "14.001",
+    "transaction": "false",
+    "warmup": "1s"
+  }
+}

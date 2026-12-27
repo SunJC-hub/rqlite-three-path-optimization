@@ -1,0 +1,3 @@
+[snapshot-store] 2026/12/06 00:14:46 store initialized using /data/rqlite-course/node.1/wsnapshots
+[snapshot-store] 2026/12/06 00:14:46 completed CRC32 check of 2 snapshot directories in 2.2543ms
+restored=true snapshot_id=3-3133-1796487280248 index=3133 term=3 bytes=16575058 dst=/tmp/rq-c1-restored.db

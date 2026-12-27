@@ -1,0 +1,3 @@
+[19:34:46] start rqloadrt c=8 duration=12s
+[19:34:49] node4 Raft 4008 blocked at 2026-12-27T19:34:49+08:00
+[19:34:59] PARTITION_CHECK_OK {"requests":131327,"qps":13131.025,"errors":0,"semantic":20,"ok_fallbacks":20,"client_errors":0,"max_us":207546}

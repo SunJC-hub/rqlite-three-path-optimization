@@ -1,0 +1,4 @@
+strategy	n	req/s	stmt/s	p50_us	p99_us	p999_us	max_us	wal_peak_mb	snapshots	snap_dur_s	rto_ms
+default	5	50	400	55809	133323	453722	513176	16	1	0.06	117
+dynamic	5	47	374	59011	107194	520329	731115	19	1	0.08	117
+high	5	48	383	58242	103299	466073	640937	82	0	0.23	116

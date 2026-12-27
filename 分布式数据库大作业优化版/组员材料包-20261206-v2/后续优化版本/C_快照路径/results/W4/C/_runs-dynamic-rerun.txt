@@ -1,0 +1,16 @@
+[03:09:34] [c-dynamic-rerun] ===== dynamic rep=1: restart cluster (autosnap off, keep data) =====
+[03:10:03] [c-dynamic-rerun] leader=node1 orders_rows=500000 snaps_before=3 wal0=0MB
+[03:11:08] [c-dynamic-rerun] dynamic rep1 done: {"events":["low-load-window","low-load-window","low-load-window","low-load-window"],"rates":[0,1,18,0]} snaps=-2 wal_peak=20MB snapdur=0.041813s rto=116ms
+[03:11:08] [c-dynamic-rerun] ===== dynamic rep=2: restart cluster (autosnap off, keep data) =====
+[03:11:37] [c-dynamic-rerun] leader=node1 orders_rows=500000 snaps_before=2 wal0=0MB
+[03:12:41] [c-dynamic-rerun] dynamic rep2 done: {"events":["low-load-window","low-load-window","low-load-window","low-load-window"],"rates":[1,3,6,7]} snaps=1 wal_peak=21MB snapdur=0.065638s rto=116ms
+[03:12:41] [c-dynamic-rerun] ===== dynamic rep=3: restart cluster (autosnap off, keep data) =====
+[03:13:10] [c-dynamic-rerun] leader=node1 orders_rows=500000 snaps_before=1 wal0=0MB
+[03:14:14] [c-dynamic-rerun] dynamic rep3 done: {"events":["low-load-window","low-load-window","low-load-window","low-load-window"],"rates":[2,3,7,8]} snaps=1 wal_peak=21MB snapdur=0.041612s rto=115ms
+[03:14:14] [c-dynamic-rerun] ===== dynamic rep=4: restart cluster (autosnap off, keep data) =====
+[03:14:43] [c-dynamic-rerun] leader=node1 orders_rows=500000 snaps_before=3 wal0=0MB
+[03:15:47] [c-dynamic-rerun] dynamic rep4 done: {"events":["low-load-window","low-load-window","low-load-window","low-load-window"],"rates":[1,2,6,9]} snaps=-2 wal_peak=21MB snapdur=0.045702s rto=116ms
+[03:15:47] [c-dynamic-rerun] ===== dynamic rep=5: restart cluster (autosnap off, keep data) =====
+[03:16:16] [c-dynamic-rerun] leader=node1 orders_rows=500000 snaps_before=2 wal0=0MB
+[03:17:21] [c-dynamic-rerun] dynamic rep5 done: {"events":["low-load-window","low-load-window","low-load-window","low-load-window"],"rates":[2,4,4,8]} snaps=1 wal_peak=21MB snapdur=0.046314s rto=123ms
+[03:17:21] [c-dynamic-rerun] ===== dynamic 复跑完成，事件摘要 =====

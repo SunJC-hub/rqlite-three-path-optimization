@@ -1,0 +1,37 @@
+{
+  "label": "router-orig-base-c32",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:5001"
+  ],
+  "concurrency": 32,
+  "batch": 1,
+  "duration_sec": 18.002,
+  "requests": 320924,
+  "errors": 0,
+  "statements": 320924,
+  "requests_per_sec": 17826.823,
+  "statements_per_sec": 17826.823,
+  "latency": {
+    "count": 320924,
+    "mean_us": 1794.01,
+    "p50_us": 1474,
+    "p90_us": 3383,
+    "p95_us": 4120,
+    "p99_us": 5861,
+    "p999_us": 8327,
+    "min_us": 74,
+    "max_us": 17187
+  },
+  "start": "2026-12-15T18:38:05.869276459+08:00",
+  "end": "2026-12-15T18:38:25.871586457+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "20.002",
+    "transaction": "false",
+    "warmup": "2s"
+  }
+}

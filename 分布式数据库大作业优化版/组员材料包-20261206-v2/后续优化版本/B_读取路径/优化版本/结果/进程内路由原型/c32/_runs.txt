@@ -1,0 +1,97 @@
+[19:25:57] ===== P1-1 in-process compare: CONC=32 REPS=5 DUR=10s WARM=2s scenarios=healthy,sigstop =====
+[19:25:57] ===== setup rep 1: fresh five-node cluster + preload 20k =====
+[19:26:07] run scenario=healthy variant=native rep=1
+[19:26:17] healthy/native r1: {"qps":14589.934,"p50_us":1382,"p99_us":9961,"p999_us":14757,"max_us":25050,"errors":0,"requests":116775}
+[19:26:19] run scenario=healthy variant=proxy rep=1
+[19:26:29] healthy/proxy r1: {"qps":9646.356,"p50_us":2596,"p99_us":11421,"p999_us":15483,"max_us":22148,"errors":0,"requests":77192}
+[19:26:30] run scenario=healthy variant=inproc rep=1
+[19:26:41] healthy/inproc r1: {"qps":6042.467,"p50_us":2852,"p99_us":30411,"p999_us":53917,"max_us":113832,"errors":0,"requests":48410}
+[19:26:42] run scenario=sigstop variant=native rep=1
+[19:26:47] SIGSTOP node4 pid=5975 variant=native rep=1
+[19:26:52] SIGCONT node4 variant=native rep=1
+[19:26:52] sigstop/native r1: {"qps":3810.614,"p50_us":1951,"p99_us":16688,"p999_us":5019622,"max_us":5031540,"errors":11,"requests":30742}
+[19:26:59] run scenario=sigstop variant=proxy rep=1
+[19:27:04] SIGSTOP node4 pid=5975 variant=proxy rep=1
+[19:27:09] SIGCONT node4 variant=proxy rep=1
+[19:27:09] sigstop/proxy r1: {"qps":6525.102,"p50_us":3418,"p99_us":26288,"p999_us":54436,"max_us":280223,"errors":0,"requests":52237}
+[19:27:15] run scenario=sigstop variant=inproc rep=1
+[19:27:20] SIGSTOP node4 pid=5975 variant=inproc rep=1
+[19:27:25] SIGCONT node4 variant=inproc rep=1
+[19:27:25] sigstop/inproc r1: {"qps":8773.668,"p50_us":2054,"p99_us":18629,"p999_us":42443,"max_us":253823,"errors":0,"requests":70286}
+[19:27:28] ===== setup rep 2: fresh five-node cluster + preload 20k =====
+[19:27:42] run scenario=healthy variant=proxy rep=2
+[19:27:52] healthy/proxy r2: {"qps":2042.095,"p50_us":10852,"p99_us":85009,"p999_us":134280,"max_us":216476,"errors":0,"requests":16348}
+[19:27:54] run scenario=healthy variant=inproc rep=2
+[19:28:04] healthy/inproc r2: {"qps":5389.716,"p50_us":2562,"p99_us":39497,"p999_us":72010,"max_us":114017,"errors":0,"requests":43175}
+[19:28:06] run scenario=healthy variant=native rep=2
+[19:28:16] healthy/native r2: {"qps":2956.638,"p50_us":4347,"p99_us":62417,"p999_us":87540,"max_us":123935,"errors":0,"requests":23661}
+[19:28:20] run scenario=sigstop variant=proxy rep=2
+[19:28:26] SIGSTOP node4 pid=6993 variant=proxy rep=2
+[19:28:31] SIGCONT node4 variant=proxy rep=2
+[19:28:32] sigstop/proxy r2: {"qps":1880.477,"p50_us":11938,"p99_us":87364,"p999_us":259831,"max_us":306446,"errors":0,"requests":15129}
+[19:28:36] run scenario=sigstop variant=inproc rep=2
+[19:28:41] SIGSTOP node4 pid=6993 variant=inproc rep=2
+[19:28:46] SIGCONT node4 variant=inproc rep=2
+[19:28:47] sigstop/inproc r2: {"qps":2956.217,"p50_us":4338,"p99_us":63776,"p999_us":93744,"max_us":136352,"errors":0,"requests":23735}
+[19:28:51] run scenario=sigstop variant=native rep=2
+[19:28:57] SIGSTOP node4 pid=6993 variant=native rep=2
+[19:29:02] SIGCONT node4 variant=native rep=2
+[19:29:02] sigstop/native r2: {"qps":1309.557,"p50_us":3748,"p99_us":60320,"p999_us":5195687,"max_us":5210117,"errors":10,"requests":11100}
+[19:29:06] ===== setup rep 3: fresh five-node cluster + preload 20k =====
+[19:29:18] run scenario=healthy variant=inproc rep=3
+[19:29:29] healthy/inproc r3: {"qps":4649.7,"p50_us":3375,"p99_us":44125,"p999_us":78374,"max_us":122107,"errors":0,"requests":37234}
+[19:29:30] run scenario=healthy variant=native rep=3
+[19:29:41] healthy/native r3: {"qps":3760.503,"p50_us":3646,"p99_us":54898,"p999_us":79835,"max_us":99909,"errors":0,"requests":30103}
+[19:29:43] run scenario=healthy variant=proxy rep=3
+[19:29:53] healthy/proxy r3: {"qps":6184.171,"p50_us":4003,"p99_us":20639,"p999_us":34907,"max_us":48822,"errors":0,"requests":49500}
+[19:29:55] run scenario=sigstop variant=inproc rep=3
+[19:30:00] SIGSTOP node4 pid=7921 variant=inproc rep=3
+[19:30:05] SIGCONT node4 variant=inproc rep=3
+[19:30:05] sigstop/inproc r3: {"qps":10523.25,"p50_us":1893,"p99_us":12160,"p999_us":15678,"max_us":24084,"errors":0,"requests":84242}
+[19:30:11] run scenario=sigstop variant=native rep=3
+[19:30:16] SIGSTOP node4 pid=7921 variant=native rep=3
+[19:30:21] SIGCONT node4 variant=native rep=3
+[19:30:21] sigstop/native r3: {"qps":4529.893,"p50_us":1670,"p99_us":12090,"p999_us":25899,"max_us":5019166,"errors":5,"requests":36441}
+[19:30:28] run scenario=sigstop variant=proxy rep=3
+[19:30:33] SIGSTOP node4 pid=7921 variant=proxy rep=3
+[19:30:38] SIGCONT node4 variant=proxy rep=3
+[19:30:38] sigstop/proxy r3: {"qps":4562.756,"p50_us":4000,"p99_us":46779,"p999_us":71313,"max_us":118427,"errors":0,"requests":36521}
+[19:30:42] ===== setup rep 4: fresh five-node cluster + preload 20k =====
+[19:30:51] run scenario=healthy variant=native rep=4
+[19:31:01] healthy/native r4: {"qps":15801.081,"p50_us":1278,"p99_us":9103,"p999_us":13036,"max_us":22142,"errors":0,"requests":126459}
+[19:31:03] run scenario=healthy variant=proxy rep=4
+[19:31:13] healthy/proxy r4: {"qps":2661.432,"p50_us":7592,"p99_us":67444,"p999_us":104757,"max_us":157992,"errors":0,"requests":21315}
+[19:31:14] run scenario=healthy variant=inproc rep=4
+[19:31:25] healthy/inproc r4: {"qps":12599.41,"p50_us":1538,"p99_us":11085,"p999_us":14966,"max_us":21955,"errors":0,"requests":100840}
+[19:31:26] run scenario=sigstop variant=native rep=4
+[19:31:31] SIGSTOP node4 pid=8967 variant=native rep=4
+[19:31:36] SIGCONT node4 variant=native rep=4
+[19:31:36] sigstop/native r4: {"qps":6032.752,"p50_us":1258,"p99_us":9061,"p999_us":14627,"max_us":5048148,"errors":7,"requests":49020}
+[19:31:42] run scenario=sigstop variant=proxy rep=4
+[19:31:47] SIGSTOP node4 pid=8967 variant=proxy rep=4
+[19:31:52] SIGCONT node4 variant=proxy rep=4
+[19:31:52] sigstop/proxy r4: {"qps":7606.936,"p50_us":3270,"p99_us":13915,"p999_us":21025,"max_us":254948,"errors":0,"requests":60896}
+[19:31:58] run scenario=sigstop variant=inproc rep=4
+[19:32:03] SIGSTOP node4 pid=8967 variant=inproc rep=4
+[19:32:08] SIGCONT node4 variant=inproc rep=4
+[19:32:08] sigstop/inproc r4: {"qps":9810.345,"p50_us":1966,"p99_us":13565,"p999_us":21652,"max_us":37567,"errors":0,"requests":78529}
+[19:32:12] ===== setup rep 5: fresh five-node cluster + preload 20k =====
+[19:32:23] run scenario=healthy variant=proxy rep=5
+[19:32:33] healthy/proxy r5: {"qps":9654.914,"p50_us":2617,"p99_us":11054,"p999_us":15155,"max_us":21869,"errors":0,"requests":77299}
+[19:32:34] run scenario=healthy variant=inproc rep=5
+[19:32:44] healthy/inproc r5: {"qps":11799.104,"p50_us":1675,"p99_us":11153,"p999_us":16056,"max_us":33098,"errors":0,"requests":94474}
+[19:32:46] run scenario=healthy variant=native rep=5
+[19:32:56] healthy/native r5: {"qps":15468.042,"p50_us":1301,"p99_us":9505,"p999_us":13657,"max_us":23429,"errors":0,"requests":123824}
+[19:32:57] run scenario=sigstop variant=proxy rep=5
+[19:33:03] SIGSTOP node4 pid=9987 variant=proxy rep=5
+[19:33:08] SIGCONT node4 variant=proxy rep=5
+[19:33:08] sigstop/proxy r5: {"qps":8816.051,"p50_us":2820,"p99_us":11752,"p999_us":16023,"max_us":255552,"errors":0,"requests":70573}
+[19:33:13] run scenario=sigstop variant=inproc rep=5
+[19:33:18] SIGSTOP node4 pid=9987 variant=inproc rep=5
+[19:33:23] SIGCONT node4 variant=inproc rep=5
+[19:33:23] sigstop/inproc r5: {"qps":11463.208,"p50_us":1691,"p99_us":11391,"p999_us":15266,"max_us":25400,"errors":0,"requests":91740}
+[19:33:29] run scenario=sigstop variant=native rep=5
+[19:33:34] SIGSTOP node4 pid=9987 variant=native rep=5
+[19:33:39] SIGCONT node4 variant=native rep=5
+[19:33:39] sigstop/native r5: {"qps":6018.947,"p50_us":1270,"p99_us":9282,"p999_us":14211,"max_us":5012927,"errors":0,"requests":48328}
+[19:33:46] INPROC_COMPARE_DONE -> /mnt/d/大作业/分布式数据库大作业/分布式数据库大作业优化版/组员材料包-20261206-v2/后续优化版本/B_读取路径/优化版本/结果/进程内路由原型/c32

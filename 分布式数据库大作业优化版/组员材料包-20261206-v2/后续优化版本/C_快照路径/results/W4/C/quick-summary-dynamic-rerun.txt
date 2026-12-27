@@ -1,0 +1,6 @@
+dynamic-r1 events=4 reasons=['low-load-window', 'low-load-window', 'low-load-window', 'low-load-window'] rates=[0, 1, 18, 0] entries=[652, 649, 658, 617] durs=[92, 121, 318, 102] wal_peak=20MB p99_us=109763
+dynamic-r2 events=4 reasons=['low-load-window', 'low-load-window', 'low-load-window', 'low-load-window'] rates=[1, 3, 6, 7] entries=[660, 665, 632, 661] durs=[219, 234, 80, 132] wal_peak=21MB p99_us=95272
+dynamic-r3 events=4 reasons=['low-load-window', 'low-load-window', 'low-load-window', 'low-load-window'] rates=[2, 3, 7, 8] entries=[666, 672, 587, 627] durs=[97, 98, 484, 201] wal_peak=21MB p99_us=161682
+dynamic-r4 events=4 reasons=['low-load-window', 'low-load-window', 'low-load-window', 'low-load-window'] rates=[1, 2, 6, 9] entries=[666, 656, 654, 670] durs=[100, 270, 77, 326] wal_peak=21MB p99_us=95546
+dynamic-r5 events=4 reasons=['low-load-window', 'low-load-window', 'low-load-window', 'low-load-window'] rates=[2, 4, 4, 8] entries=[667, 668, 652, 621] durs=[92, 111, 95, 136] wal_peak=21MB p99_us=100179
+总事件=20, 每轮中位=4

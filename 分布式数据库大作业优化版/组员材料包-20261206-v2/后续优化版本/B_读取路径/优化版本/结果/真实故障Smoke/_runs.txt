@@ -1,0 +1,31 @@
+[04:39:31] runtime=/root/rqlite-replay-20261215 root=/dev/shm/rqlite-b-smoke out=/mnt/d/大作业/分布式数据库大作业/分布式数据库大作业优化版/组员材料包-20261206-v2/后续优化版本/B_读取路径/优化版本/脚本/../结果/真实故障Smoke
+[04:39:31] binaries: candidate=23d5530b6ba53a8c03e207e7fb6c66d45489da40de14e1a18b8005933112bc52 preP0=4277e10689ce9cc1635a5c7c47e916509b9f5f38f19235f1acc6b1a321e3095c
+[04:39:31] ===== setup sigstop-r1: fresh cluster + preload 20k =====
+[04:39:41] ===== sigstop r1: start read/write =====
+[04:39:46] SIGSTOP node4 pid=111
+[04:39:51] SIGCONT node4
+[04:40:03] sigstop r1 done: {"qps":5212.785,"p99":5710,"max":35230,"errors":0,"requests":93854}
+[04:40:03] ===== setup sigstop-r2: fresh cluster + preload 20k =====
+[04:40:12] ===== sigstop r2: start read/write =====
+[04:40:17] SIGSTOP node4 pid=393
+[04:40:22] SIGCONT node4
+[04:40:34] sigstop r2 done: {"qps":5115.86,"p99":5788,"max":253265,"errors":0,"requests":92094}
+[04:40:34] ===== setup midkill-r1: fresh cluster + preload 20k =====
+[04:40:43] ===== midkill r1: start read/write =====
+[04:40:48] kill -9 node4 pid=674 at ~5s
+[04:41:14] midkill r1 done: {"qps":5094.702,"p99":5933,"max":45168,"errors":0,"requests":91711} node4_restart_rto_ms=449
+[04:41:14] ===== setup midkill-r2: fresh cluster + preload 20k =====
+[04:41:23] ===== midkill r2: start read/write =====
+[04:41:28] kill -9 node4 pid=1149 at ~5s
+[04:41:53] midkill r2 done: {"qps":5373.487,"p99":5537,"max":27449,"errors":0,"requests":96737} node4_restart_rto_ms=444
+[04:41:53] ===== setup partition-preP0: fresh cluster + preload 20k =====
+[04:42:03] SQL-error probe preP0: ok=true (/mnt/d/大作业/分布式数据库大作业/分布式数据库大作业优化版/组员材料包-20261206-v2/后续优化版本/B_读取路径/优化版本/脚本/../结果/真实故障Smoke/partition-preP0/sql-error-responses.txt)
+[04:42:05] partition preP0: node4 Raft 4008 blocked at ~2s
+[04:42:18] partition preP0: node4 freshness recovered
+[04:42:19] partition preP0 done: {"qps":7759.45,"p99":3579,"max":20634,"errors":42859,"requests":100884}
+[04:42:19] ===== setup partition-candidate: fresh cluster + preload 20k =====
+[04:42:29] SQL-error probe candidate: ok=true (/mnt/d/大作业/分布式数据库大作业/分布式数据库大作业优化版/组员材料包-20261206-v2/后续优化版本/B_读取路径/优化版本/脚本/../结果/真实故障Smoke/partition-candidate/sql-error-responses.txt)
+[04:42:31] partition candidate: node4 Raft 4008 blocked at ~2s
+[04:42:43] partition candidate: node4 freshness recovered
+[04:42:45] partition candidate done: {"qps":7060.382,"p99":4026,"max":14541,"errors":0,"requests":91797}
+[04:42:47] ===== smoke complete =====

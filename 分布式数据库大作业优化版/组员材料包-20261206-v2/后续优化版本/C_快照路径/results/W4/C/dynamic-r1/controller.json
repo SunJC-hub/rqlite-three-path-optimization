@@ -1,0 +1,50 @@
+{
+  "leader": "127.0.0.1:4001",
+  "duration_sec": 62.000761965,
+  "events": [
+    {
+      "t_ms": 11000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 652,
+      "wal_mb": 20,
+      "entries_per_sec": 0,
+      "snapshot_duration_ms": 92,
+      "http_code": 200
+    },
+    {
+      "t_ms": 26000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 649,
+      "wal_mb": 20,
+      "entries_per_sec": 1,
+      "snapshot_duration_ms": 121,
+      "http_code": 200
+    },
+    {
+      "t_ms": 41000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 658,
+      "wal_mb": 20,
+      "entries_per_sec": 18,
+      "snapshot_duration_ms": 318,
+      "http_code": 200
+    },
+    {
+      "t_ms": 57000,
+      "reason": "low-load-window",
+      "entries_since_snapshot": 617,
+      "wal_mb": 19,
+      "entries_per_sec": 0,
+      "snapshot_duration_ms": 102,
+      "http_code": 200
+    }
+  ],
+  "soft_entries": 500,
+  "hard_entries": 10000000,
+  "hard_wal_mb": 128,
+  "low_rate_entries_per_sec": 20,
+  "min_interval_ms": 3000,
+  "max_interval_ms": 20000,
+  "final_wal_mb": 0,
+  "final_entries_since_snapshot": 0
+}

@@ -1,0 +1,7 @@
+﻿run,scenario,requests,read_errors,error_rate_pct,success_qps,p50_ms,p99_ms,p99_9_ms,max_ms,write_stmt_per_s,write_errors,router_total,router_errors,router_fallbacks,router_successful_fallbacks,router_timeouts,router_semantic_errors,router_status_errors,router_client_errors,cooldown_entries,fault
+midkill-r1,midkill,91711,0,0.0,5094.8,1.2,5.933,11.74,45.168,3477.3,0,102939,8,8,8,0,0,0,0,58,"{""injection"": ""kill -9 node4 at 5s"", ""kill_at_ms"": 5015}"
+midkill-r2,midkill,96737,0,0.0,5373.4,1.151,5.537,8.546,27.449,3697.3,0,108540,8,8,8,0,0,0,0,58,"{""injection"": ""kill -9 node4 at 5s"", ""kill_at_ms"": 5019}"
+partition-candidate,partition,91797,0,0.0,7060.2,0.911,4.026,5.954,14.541,,,99723,15,15,15,0,15,0,0,15,"{""injection"": ""tc drop node4 Raft 4008; HTTP 4007 stays up"", ""block_at_ms"": 18, ""collect_at_ms"": 12043, ""writer"": false}"
+partition-preP0,partition,100884,42859,42.48,4463.1,0.832,3.579,6.038,20.634,,,108700,0,0,0,0,,,0,0,"{""injection"": ""tc drop node4 Raft 4008; HTTP 4007 stays up"", ""block_at_ms"": 94, ""collect_at_ms"": 12034, ""writer"": false}"
+sigstop-r1,sigstop,93854,0,0.0,5212.7,1.187,5.71,9.321,35.23,3515.7,0,106330,0,0,0,0,0,0,0,14,"{""injection"": ""SIGSTOP node4 5s"", ""stop_at_ms"": 5020, ""cont_at_ms"": 10034, ""stop_ms"": 5013}"
+sigstop-r2,sigstop,92094,0,0.0,5115.8,1.185,5.788,9.744,253.265,3448.7,0,103210,8,8,8,8,0,0,0,22,"{""injection"": ""SIGSTOP node4 5s"", ""stop_at_ms"": 5015, ""cont_at_ms"": 10031, ""stop_ms"": 5016}"

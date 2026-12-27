@@ -1,0 +1,37 @@
+{
+  "label": "smoke-partition-candidate",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:5001"
+  ],
+  "concurrency": 8,
+  "batch": 1,
+  "duration_sec": 13.002,
+  "requests": 91797,
+  "errors": 0,
+  "statements": 91797,
+  "requests_per_sec": 7060.382,
+  "statements_per_sec": 7060.382,
+  "latency": {
+    "count": 91797,
+    "mean_us": 1131.91,
+    "p50_us": 911,
+    "p90_us": 1916,
+    "p95_us": 2479,
+    "p99_us": 4026,
+    "p999_us": 5954,
+    "min_us": 278,
+    "max_us": 14541
+  },
+  "start": "2026-12-27T04:42:29.087522505+08:00",
+  "end": "2026-12-27T04:42:43.08922706+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "14.002",
+    "transaction": "false",
+    "warmup": "1s"
+  }
+}

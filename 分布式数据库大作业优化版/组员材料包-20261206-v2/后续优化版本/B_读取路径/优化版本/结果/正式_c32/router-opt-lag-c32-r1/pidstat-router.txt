@@ -1,0 +1,19 @@
+Linux 6.6.87.2-microsoft-standard-WSL2 (LAPTOP-EN1BTREV) 	12/15/26 	_x86_64_	(12 CPU)
+
+18:29:30      UID       PID    %usr %system  %guest   %wait    %CPU   CPU  Command
+18:29:31        0      3271  155.00   80.00    0.00   22.00  235.00     7  rqrouter-candid
+18:29:32        0      3271  132.00   82.00    0.00   19.00  214.00     3  rqrouter-candid
+18:29:33        0      3271   96.00   51.00    0.00    0.00  147.00     3  rqrouter-candid
+18:29:34        0      3271  132.00   69.00    0.00    0.00  201.00     3  rqrouter-candid
+18:29:35        0      3271  130.00   74.00    0.00    0.00  204.00     3  rqrouter-candid
+18:29:36        0      3271  129.00   65.00    0.00    0.00  194.00     3  rqrouter-candid
+18:29:37        0      3271  135.00   68.00    0.00    0.00  203.00     3  rqrouter-candid
+18:29:38        0      3271  126.00   68.00    0.00    0.00  194.00     3  rqrouter-candid
+18:29:39        0      3271  134.00   68.00    0.00    4.00  202.00     9  rqrouter-candid
+18:29:40        0      3271  135.00   61.00    0.00   15.00  196.00    11  rqrouter-candid
+18:29:41        0      3271  158.00   83.00    0.00   30.00  241.00     7  rqrouter-candid
+18:29:42        0      3271  153.00   82.00    0.00   25.00  235.00     0  rqrouter-candid
+18:29:43        0      3271  149.00   63.00    0.00   24.00  212.00     3  rqrouter-candid
+18:29:44        0      3271  154.00   79.00    0.00    5.00  233.00     5  rqrouter-candid
+18:29:45        0      3271  167.00   61.00    0.00    0.00  228.00     5  rqrouter-candid
+Average:        0      3271  139.00   70.27    0.00    9.60  209.27     -  rqrouter-candid

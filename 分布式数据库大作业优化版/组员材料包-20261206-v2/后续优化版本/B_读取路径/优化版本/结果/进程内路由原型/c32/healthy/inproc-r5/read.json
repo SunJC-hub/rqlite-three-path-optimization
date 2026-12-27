@@ -1,0 +1,84 @@
+{
+  "label": "inproc-c32",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:4001"
+  ],
+  "concurrency": 32,
+  "duration_sec": 8.007,
+  "requests": 94474,
+  "errors": 0,
+  "statements": 94474,
+  "requests_per_sec": 11799.104,
+  "statements_per_sec": 11799.104,
+  "latency": {
+    "count": 94474,
+    "mean_us": 2711.59,
+    "p50_us": 1675,
+    "p90_us": 6588,
+    "p95_us": 8080,
+    "p99_us": 11153,
+    "p999_us": 16056,
+    "min_us": 131,
+    "max_us": 33098
+  },
+  "start": "2026-12-27T19:32:34.669732626+08:00",
+  "end": "2026-12-27T19:32:44.676611758+08:00",
+  "extra": {
+    "freshness": "1s",
+    "freshness_strict": "false",
+    "lag_threshold": "200",
+    "leader": "http://127.0.0.1:4001",
+    "level": "none",
+    "replicas": "http://127.0.0.1:4007,http://127.0.0.1:4009",
+    "total_elapsed_sec": "10.007",
+    "transport": "in-process-roundtripper",
+    "warmup": "2s"
+  },
+  "routing": {
+    "leader": "http://127.0.0.1:4001",
+    "leader_commit": 9128,
+    "leader_last_poll_ns": 1798371164569411756,
+    "leader_poll_errors": 0,
+    "replica_timeout_ms": 250,
+    "total": 116892,
+    "leader_hits": 0,
+    "replica_hits": 116892,
+    "fallbacks": 0,
+    "errors": 0,
+    "client_errors": 0,
+    "client_cancels": 0,
+    "replica_timeouts": 0,
+    "successful_fallbacks": 0,
+    "replica_status_errors": 0,
+    "replica_semantic_errors": 0,
+    "replicas": [
+      {
+        "addr": "http://127.0.0.1:4007",
+        "healthy": true,
+        "applied_index": 9127,
+        "lag": 1,
+        "attempts": 47149,
+        "hits": 47149,
+        "errors": 0,
+        "successes": 47149,
+        "in_flight": 0,
+        "blocked_until_ns": 0,
+        "cooldown_entries": 0
+      },
+      {
+        "addr": "http://127.0.0.1:4009",
+        "healthy": true,
+        "applied_index": 9128,
+        "lag": 0,
+        "attempts": 69743,
+        "hits": 69743,
+        "errors": 0,
+        "successes": 69743,
+        "in_flight": 0,
+        "blocked_until_ns": 0,
+        "cooldown_entries": 0
+      }
+    ]
+  }
+}

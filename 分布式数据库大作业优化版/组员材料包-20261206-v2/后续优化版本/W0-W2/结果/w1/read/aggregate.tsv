@@ -1,0 +1,8 @@
+label	runs	qps	p50_us	p95_us	p99_us	p999_us	errs
+read-leader-weak-c1	5	4868.47	192	314	403	515	0
+read-leader-weak-c16	5	20978.17	337	2558	3366	4458	0
+read-leader-weak-c4	5	17641.79	199	429	638	930	0
+read-replica-auto-c16	5	18717.45	371	2898	3726	4827	0
+read-replica-auto-c4	5	15057.63	236	503	738	1055	0
+read-replica-none-c16	5	18515.24	375	2940	3773	4818	0
+read-replica-none-c4	5	16009.16	220	476	698	1010	0

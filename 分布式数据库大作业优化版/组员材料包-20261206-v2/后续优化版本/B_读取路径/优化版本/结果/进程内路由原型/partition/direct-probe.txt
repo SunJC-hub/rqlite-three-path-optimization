@@ -1,0 +1,17 @@
+timestamp=2026-12-27T19:34:50+08:00
+--- port 4007 HTTP /status ---
+HTTP 200
+--- port 4007 level=none freshness=1s ---
+{"results":[],"error":"stale read"}
+HTTP 200
+--- port 4007 level=none freshness=1s freshness_strict ---
+{"results":[],"error":"stale read"}
+HTTP 200
+--- port 4009 HTTP /status ---
+HTTP 200
+--- port 4009 level=none freshness=1s ---
+{"results":[{"columns":["COUNT(*)"],"types":["integer"],"values":[[20000]]}]}
+HTTP 200
+--- port 4009 level=none freshness=1s freshness_strict ---
+{"results":[{"columns":["COUNT(*)"],"types":["integer"],"values":[[20000]]}]}
+HTTP 200

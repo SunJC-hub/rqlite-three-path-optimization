@@ -1,0 +1,37 @@
+{
+  "label": "smoke-midkill",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:5001"
+  ],
+  "concurrency": 8,
+  "batch": 1,
+  "duration_sec": 18.001,
+  "requests": 91711,
+  "errors": 0,
+  "statements": 91711,
+  "requests_per_sec": 5094.702,
+  "statements_per_sec": 5094.702,
+  "latency": {
+    "count": 91711,
+    "mean_us": 1568.8,
+    "p50_us": 1200,
+    "p90_us": 2904,
+    "p95_us": 3819,
+    "p99_us": 5933,
+    "p999_us": 11740,
+    "min_us": 300,
+    "max_us": 45168
+  },
+  "start": "2026-12-27T04:40:43.837792192+08:00",
+  "end": "2026-12-27T04:41:03.839043015+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "20.001",
+    "transaction": "false",
+    "warmup": "2s"
+  }
+}

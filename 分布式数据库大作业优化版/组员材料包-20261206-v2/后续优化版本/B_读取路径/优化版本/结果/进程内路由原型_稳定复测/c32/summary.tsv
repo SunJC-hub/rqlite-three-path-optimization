@@ -1,0 +1,7 @@
+scenario	variant	n	qps	p50_us	p99_us	p999_us	max_us	errors	client_cpu_pct	router_cpu_pct	replica_timeouts	fallbacks	semantic_errors	replica_hits	leader_hits
+healthy	inproc	5	11850	1573	12080	17428	32091	0	185.4	-	0	0	0	243169	0
+healthy	native	5	16635	1186	8981	13568	35025	0	176.0	-	0	0	0	0	0
+healthy	proxy	5	10203	2454	10678	14794	30241	0	123.9	217.4	0	0	0	203335	0
+sigstop	inproc	5	11838	1510	12546	20746	256164	0	171.2	-	32	226	0	237754	226
+sigstop	native	5	10990	1280	10090	15268	5019659	31	129.9	-	0	0	0	0	0
+sigstop	proxy	5	9589	2547	11587	16844	255558	0	117.8	203.8	32	32	0	193222	32

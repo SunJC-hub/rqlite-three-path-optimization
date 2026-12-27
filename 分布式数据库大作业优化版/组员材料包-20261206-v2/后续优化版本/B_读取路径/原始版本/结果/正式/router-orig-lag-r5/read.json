@@ -1,0 +1,37 @@
+{
+  "label": "router-orig-lag",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:5001"
+  ],
+  "concurrency": 8,
+  "batch": 1,
+  "duration_sec": 18.001,
+  "requests": 147060,
+  "errors": 1,
+  "statements": 147059,
+  "requests_per_sec": 8169.468,
+  "statements_per_sec": 8169.413,
+  "latency": {
+    "count": 147060,
+    "mean_us": 978.32,
+    "p50_us": 617,
+    "p90_us": 1144,
+    "p95_us": 1378,
+    "p99_us": 1863,
+    "p999_us": 2674,
+    "min_us": 117,
+    "max_us": 5005537
+  },
+  "start": "2026-12-15T17:53:07.522030828+08:00",
+  "end": "2026-12-15T17:53:27.095582945+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "20.001",
+    "transaction": "false",
+    "warmup": "2s"
+  }
+}

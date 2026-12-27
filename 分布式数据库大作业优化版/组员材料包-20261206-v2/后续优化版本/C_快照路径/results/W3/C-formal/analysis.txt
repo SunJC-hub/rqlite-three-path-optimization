@@ -1,0 +1,5 @@
+=== analysis ===
+strategy	n	req_s	stmt_s	p50_us	p99_us	p999_us	max_us	wal_peak_mb	snapshots	rto_ms
+default	2	97	780	38358	106626	423518	441070	22	2	168
+dynamic	2	97	775	38382	147218	315433	532088	26	1	222
+high	2	101	806	38339	62833	114758	741904	127	0	168

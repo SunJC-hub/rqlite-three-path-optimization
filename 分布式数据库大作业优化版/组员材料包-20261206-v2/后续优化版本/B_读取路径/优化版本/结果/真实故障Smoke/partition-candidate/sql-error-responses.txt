@@ -1,0 +1,4 @@
+attempt=1 http=200 body={"results":[{"error":"no such table: definitely_missing_smoke_table","error_v2":{"message":"no such table: definitely_missing_smoke_table","sqlite":{"code":1,"extended_code":1}}}]}
+attempt=2 http=200 body={"results":[{"error":"no such table: definitely_missing_smoke_table","error_v2":{"message":"no such table: definitely_missing_smoke_table","sqlite":{"code":1,"extended_code":1}}}]}
+attempt=3 http=200 body={"results":[{"error":"no such table: definitely_missing_smoke_table","error_v2":{"message":"no such table: definitely_missing_smoke_table","sqlite":{"code":1,"extended_code":1}}}]}
+attempt=4 http=200 body={"results":[{"error":"no such table: definitely_missing_smoke_table","error_v2":{"message":"no such table: definitely_missing_smoke_table","sqlite":{"code":1,"extended_code":1}}}]}

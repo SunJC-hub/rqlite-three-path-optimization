@@ -1,0 +1,37 @@
+{
+  "label": "",
+  "mode": "write",
+  "addrs": [
+    "http://127.0.0.1:4001"
+  ],
+  "concurrency": 4,
+  "batch": 8,
+  "duration_sec": 10.021,
+  "requests": 650,
+  "errors": 0,
+  "statements": 5200,
+  "requests_per_sec": 64.866,
+  "statements_per_sec": 518.931,
+  "latency": {
+    "count": 650,
+    "mean_us": 61575.98,
+    "p50_us": 58553,
+    "p90_us": 77987,
+    "p95_us": 84991,
+    "p99_us": 151551,
+    "p999_us": 183701,
+    "min_us": 31186,
+    "max_us": 183707
+  },
+  "start": "2026-12-06T01:23:39.550749022+08:00",
+  "end": "2026-12-06T01:23:49.571340911+08:00",
+  "extra": {
+    "freshness": "",
+    "level": "",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "10.021",
+    "transaction": "false",
+    "warmup": "0s"
+  }
+}

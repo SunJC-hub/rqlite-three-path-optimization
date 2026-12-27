@@ -1,0 +1,38 @@
+{
+  "label": "native-rr-fault",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:4007",
+    "http://127.0.0.1:4009"
+  ],
+  "concurrency": 8,
+  "batch": 1,
+  "duration_sec": 18.001,
+  "requests": 549857,
+  "errors": 274928,
+  "statements": 274929,
+  "requests_per_sec": 30546.216,
+  "statements_per_sec": 15273.136,
+  "latency": {
+    "count": 549857,
+    "mean_us": 261.04,
+    "p50_us": 192,
+    "p90_us": 559,
+    "p95_us": 769,
+    "p99_us": 1161,
+    "p999_us": 1655,
+    "min_us": 15,
+    "max_us": 5800
+  },
+  "start": "2026-12-15T17:33:05.986725488+08:00",
+  "end": "2026-12-15T17:33:25.987547866+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "20.001",
+    "transaction": "false",
+    "warmup": "2s"
+  }
+}

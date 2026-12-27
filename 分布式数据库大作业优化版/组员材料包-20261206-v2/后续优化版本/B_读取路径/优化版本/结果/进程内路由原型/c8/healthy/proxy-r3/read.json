@@ -1,0 +1,37 @@
+{
+  "label": "proxy-c8",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:5001"
+  ],
+  "concurrency": 8,
+  "batch": 1,
+  "duration_sec": 8.002,
+  "requests": 49315,
+  "errors": 0,
+  "statements": 49315,
+  "requests_per_sec": 6162.915,
+  "statements_per_sec": 6162.915,
+  "latency": {
+    "count": 49315,
+    "mean_us": 1297,
+    "p50_us": 1062,
+    "p90_us": 2213,
+    "p95_us": 2745,
+    "p99_us": 4419,
+    "p999_us": 8305,
+    "min_us": 306,
+    "max_us": 14033
+  },
+  "start": "2026-12-27T19:21:38.843673816+08:00",
+  "end": "2026-12-27T19:21:48.845569303+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "10.002",
+    "transaction": "false",
+    "warmup": "2s"
+  }
+}

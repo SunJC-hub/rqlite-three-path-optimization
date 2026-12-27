@@ -1,0 +1,2197 @@
+{
+  "tool": "w4_analyze.py",
+  "version": "1.0",
+  "generated_at": "2026-12-27T04:35:09+08:00",
+  "command": "D:\\大作业\\分布式数据库大作业\\分布式数据库大作业优化版\\组员材料包-20261206-v2\\后续优化版本\\B_读取路径\\原始版本\\脚本\\w4_analyze.py --results D:\\大作业\\分布式数据库大作业\\分布式数据库大作业优化版\\组员材料包-20261206-v2\\后续优化版本\\B_读取路径\\原始版本\\结果\\正式_c32 --mode b --groups native-rr-base-c32,native-rr-lag-c32,router-orig-base-c32,router-orig-lag-c32 --reps 5 --control native-rr-base-c32 --outdir D:\\大作业\\分布式数据库大作业\\分布式数据库大作业优化版\\组员材料包-20261206-v2\\后续优化版本\\B_读取路径\\原始版本\\图表\\正式_c32",
+  "results_dir": "D:\\大作业\\分布式数据库大作业\\分布式数据库大作业优化版\\组员材料包-20261206-v2\\后续优化版本\\B_读取路径\\原始版本\\结果\\正式_c32",
+  "outdir": "D:\\大作业\\分布式数据库大作业\\分布式数据库大作业优化版\\组员材料包-20261206-v2\\后续优化版本\\B_读取路径\\原始版本\\图表\\正式_c32",
+  "mode": "b",
+  "mode_requested": "b",
+  "control": "native-rr-base-c32",
+  "target_p99_us": 80000.0,
+  "target_p99_ms": 80.0,
+  "target_source": "缺省 80 ms（数据中未找到 target_p99_us）",
+  "reps_expected": 5,
+  "bootstrap": {
+    "statistic": "median",
+    "resamples": 10000,
+    "seed": 42,
+    "ci": "95% percentile"
+  },
+  "mann_whitney": {
+    "test": "two-sided Mann-Whitney U",
+    "p_method": "normal approximation with tie correction and continuity correction",
+    "effect_size": "r = Z / sqrt(n1+n2)",
+    "exact_permutation_max_combos": 50000
+  },
+  "group_order": [
+    "native-rr-base-c32",
+    "native-rr-lag-c32",
+    "router-orig-base-c32",
+    "router-orig-lag-c32"
+  ],
+  "groups": {
+    "native-rr-base-c32": {
+      "name": "native-rr-base-c32",
+      "kind": "b",
+      "n": 5,
+      "reps": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "runs": [
+        {
+          "group": "native-rr-base-c32",
+          "rep": 1,
+          "dir": "native-rr-base-c32-r1",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 449829,
+            "errors": 0,
+            "statements": 449829,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 776.0,
+            "p99_us": 6337.0,
+            "p999_us": 9078.0,
+            "max_us": 16707.0,
+            "mean_us": 1279.62,
+            "lat_count": 449829,
+            "requests_per_sec": 24987.296,
+            "statements_per_sec": 24987.296,
+            "throughput": 24987.296,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 26.18
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "native-rr-base-c32-r1/read.json",
+            "native-rr-base-c32-r1/pidstat-leader.txt"
+          ]
+        },
+        {
+          "group": "native-rr-base-c32",
+          "rep": 2,
+          "dir": "native-rr-base-c32-r2",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 498853,
+            "errors": 0,
+            "statements": 498853,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 720.0,
+            "p99_us": 5514.0,
+            "p999_us": 7683.0,
+            "max_us": 15630.0,
+            "mean_us": 1153.89,
+            "lat_count": 498853,
+            "requests_per_sec": 27711.521,
+            "statements_per_sec": 27711.521,
+            "throughput": 27711.521,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 24.72
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "native-rr-base-c32-r2/read.json",
+            "native-rr-base-c32-r2/pidstat-leader.txt"
+          ]
+        },
+        {
+          "group": "native-rr-base-c32",
+          "rep": 3,
+          "dir": "native-rr-base-c32-r3",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 516559,
+            "errors": 0,
+            "statements": 516559,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 691.0,
+            "p99_us": 5395.0,
+            "p999_us": 7492.0,
+            "max_us": 12567.0,
+            "mean_us": 1114.29,
+            "lat_count": 516559,
+            "requests_per_sec": 28695.102,
+            "statements_per_sec": 28695.102,
+            "throughput": 28695.102,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 25.4
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "native-rr-base-c32-r3/read.json",
+            "native-rr-base-c32-r3/pidstat-leader.txt"
+          ]
+        },
+        {
+          "group": "native-rr-base-c32",
+          "rep": 4,
+          "dir": "native-rr-base-c32-r4",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 509526,
+            "errors": 0,
+            "statements": 509526,
+            "duration_sec": 18.003,
+            "target_p99_us": 80000.0,
+            "p50_us": 714.0,
+            "p99_us": 5378.0,
+            "p999_us": 7663.0,
+            "max_us": 16126.0,
+            "mean_us": 1129.7,
+            "lat_count": 509526,
+            "requests_per_sec": 28302.713,
+            "statements_per_sec": 28302.713,
+            "throughput": 28302.713,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 25.2
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "native-rr-base-c32-r4/read.json",
+            "native-rr-base-c32-r4/pidstat-leader.txt"
+          ]
+        },
+        {
+          "group": "native-rr-base-c32",
+          "rep": 5,
+          "dir": "native-rr-base-c32-r5",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 505841,
+            "errors": 0,
+            "statements": 505841,
+            "duration_sec": 18.001,
+            "target_p99_us": 80000.0,
+            "p50_us": 706.0,
+            "p99_us": 5485.0,
+            "p999_us": 7643.0,
+            "max_us": 13103.0,
+            "mean_us": 1137.88,
+            "lat_count": 505841,
+            "requests_per_sec": 28100.204,
+            "statements_per_sec": 28100.204,
+            "throughput": 28100.204,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 24.65
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "native-rr-base-c32-r5/read.json",
+            "native-rr-base-c32-r5/pidstat-leader.txt"
+          ]
+        }
+      ],
+      "metrics": {
+        "throughput": {
+          "n": 5,
+          "median": 28100.204,
+          "mean": 27559.3672,
+          "ci95": [
+            24987.296,
+            28695.102
+          ],
+          "ci_degenerate": false,
+          "values": [
+            24987.296,
+            27711.521,
+            28695.102,
+            28302.713,
+            28100.204
+          ],
+          "min": 24987.296,
+          "max": 28695.102
+        },
+        "requests_per_sec": {
+          "n": 5,
+          "median": 28100.204,
+          "mean": 27559.3672,
+          "ci95": [
+            24987.296,
+            28695.102
+          ],
+          "ci_degenerate": false,
+          "values": [
+            24987.296,
+            27711.521,
+            28695.102,
+            28302.713,
+            28100.204
+          ],
+          "min": 24987.296,
+          "max": 28695.102
+        },
+        "statements_per_sec": {
+          "n": 5,
+          "median": 28100.204,
+          "mean": 27559.3672,
+          "ci95": [
+            24987.296,
+            28695.102
+          ],
+          "ci_degenerate": false,
+          "values": [
+            24987.296,
+            27711.521,
+            28695.102,
+            28302.713,
+            28100.204
+          ],
+          "min": 24987.296,
+          "max": 28695.102
+        },
+        "p50_us": {
+          "n": 5,
+          "median": 714.0,
+          "mean": 721.4,
+          "ci95": [
+            691.0,
+            776.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            776.0,
+            720.0,
+            691.0,
+            714.0,
+            706.0
+          ],
+          "min": 691.0,
+          "max": 776.0
+        },
+        "p99_us": {
+          "n": 5,
+          "median": 5485.0,
+          "mean": 5621.8,
+          "ci95": [
+            5378.0,
+            6337.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            6337.0,
+            5514.0,
+            5395.0,
+            5378.0,
+            5485.0
+          ],
+          "min": 5378.0,
+          "max": 6337.0
+        },
+        "p999_us": {
+          "n": 5,
+          "median": 7663.0,
+          "mean": 7911.8,
+          "ci95": [
+            7492.0,
+            9078.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            9078.0,
+            7683.0,
+            7492.0,
+            7663.0,
+            7643.0
+          ],
+          "min": 7492.0,
+          "max": 9078.0
+        },
+        "max_us": {
+          "n": 5,
+          "median": 15630.0,
+          "mean": 14826.6,
+          "ci95": [
+            12567.0,
+            16707.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            16707.0,
+            15630.0,
+            12567.0,
+            16126.0,
+            13103.0
+          ],
+          "min": 12567.0,
+          "max": 16707.0
+        },
+        "mean_us": {
+          "n": 5,
+          "median": 1137.88,
+          "mean": 1163.076,
+          "ci95": [
+            1114.29,
+            1279.62
+          ],
+          "ci_degenerate": false,
+          "values": [
+            1279.62,
+            1153.89,
+            1114.29,
+            1129.7,
+            1137.88
+          ],
+          "min": 1114.29,
+          "max": 1279.62
+        },
+        "error_rate_pct": {
+          "n": 5,
+          "median": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_degenerate": true,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": 0.0,
+          "max": 0.0
+        },
+        "leader_cpu_pct": {
+          "n": 5,
+          "median": 25.2,
+          "mean": 25.23,
+          "ci95": [
+            24.65,
+            26.18
+          ],
+          "ci_degenerate": false,
+          "values": [
+            26.18,
+            24.72,
+            25.4,
+            25.2,
+            24.65
+          ],
+          "min": 24.65,
+          "max": 26.18
+        }
+      }
+    },
+    "native-rr-lag-c32": {
+      "name": "native-rr-lag-c32",
+      "kind": "b",
+      "n": 5,
+      "reps": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "runs": [
+        {
+          "group": "native-rr-lag-c32",
+          "rep": 1,
+          "dir": "native-rr-lag-c32-r1",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 314746,
+            "errors": 0,
+            "statements": 314746,
+            "duration_sec": 18.003,
+            "target_p99_us": 80000.0,
+            "p50_us": 797.0,
+            "p99_us": 6551.0,
+            "p999_us": 9767.0,
+            "max_us": 5014378.0,
+            "mean_us": 1829.23,
+            "lat_count": 314746,
+            "requests_per_sec": 17483.352,
+            "statements_per_sec": 17483.352,
+            "throughput": 17483.352,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 33.11
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "native-rr-lag-c32-r1/read.json",
+            "native-rr-lag-c32-r1/pidstat-leader.txt"
+          ]
+        },
+        {
+          "group": "native-rr-lag-c32",
+          "rep": 2,
+          "dir": "native-rr-lag-c32-r2",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 352117,
+            "errors": 15,
+            "statements": 352102,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 718.0,
+            "p99_us": 5698.0,
+            "p999_us": 8274.0,
+            "max_us": 5008841.0,
+            "mean_us": 1634.97,
+            "lat_count": 352117,
+            "requests_per_sec": 19560.327,
+            "statements_per_sec": 19559.494,
+            "throughput": 19560.327,
+            "error_rate_pct": 0.004259947687842393,
+            "leader_cpu_pct": 30.45
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [
+            "errors=15（错误率 0.00%；若为故障注入场景属预期）"
+          ],
+          "inputs": [
+            "native-rr-lag-c32-r2/read.json",
+            "native-rr-lag-c32-r2/pidstat-leader.txt"
+          ]
+        },
+        {
+          "group": "native-rr-lag-c32",
+          "rep": 3,
+          "dir": "native-rr-lag-c32-r3",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 337484,
+            "errors": 0,
+            "statements": 337484,
+            "duration_sec": 18.003,
+            "target_p99_us": 80000.0,
+            "p50_us": 753.0,
+            "p99_us": 5947.0,
+            "p999_us": 8614.0,
+            "max_us": 5013338.0,
+            "mean_us": 1706.01,
+            "lat_count": 337484,
+            "requests_per_sec": 18746.412,
+            "statements_per_sec": 18746.412,
+            "throughput": 18746.412,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 32.87
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "native-rr-lag-c32-r3/read.json",
+            "native-rr-lag-c32-r3/pidstat-leader.txt"
+          ]
+        },
+        {
+          "group": "native-rr-lag-c32",
+          "rep": 4,
+          "dir": "native-rr-lag-c32-r4",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 337438,
+            "errors": 8,
+            "statements": 337430,
+            "duration_sec": 18.004,
+            "target_p99_us": 80000.0,
+            "p50_us": 751.0,
+            "p99_us": 6035.0,
+            "p999_us": 8993.0,
+            "max_us": 5011375.0,
+            "mean_us": 1706.35,
+            "lat_count": 337438,
+            "requests_per_sec": 18742.63,
+            "statements_per_sec": 18742.186,
+            "throughput": 18742.63,
+            "error_rate_pct": 0.002370805896194264,
+            "leader_cpu_pct": 32.51
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [
+            "errors=8（错误率 0.00%；若为故障注入场景属预期）"
+          ],
+          "inputs": [
+            "native-rr-lag-c32-r4/read.json",
+            "native-rr-lag-c32-r4/pidstat-leader.txt"
+          ]
+        },
+        {
+          "group": "native-rr-lag-c32",
+          "rep": 5,
+          "dir": "native-rr-lag-c32-r5",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 341251,
+            "errors": 2,
+            "statements": 341249,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 741.0,
+            "p99_us": 5936.0,
+            "p999_us": 9089.0,
+            "max_us": 5005293.0,
+            "mean_us": 1687.17,
+            "lat_count": 341251,
+            "requests_per_sec": 18956.415,
+            "statements_per_sec": 18956.304,
+            "throughput": 18956.415,
+            "error_rate_pct": 0.000586078868633352,
+            "leader_cpu_pct": 32.67
+          },
+          "parts": [],
+          "series": {},
+          "context": {},
+          "warnings": [
+            "errors=2（错误率 0.00%；若为故障注入场景属预期）"
+          ],
+          "inputs": [
+            "native-rr-lag-c32-r5/read.json",
+            "native-rr-lag-c32-r5/pidstat-leader.txt"
+          ]
+        }
+      ],
+      "metrics": {
+        "throughput": {
+          "n": 5,
+          "median": 18746.412,
+          "mean": 18697.8272,
+          "ci95": [
+            17483.352,
+            19560.327
+          ],
+          "ci_degenerate": false,
+          "values": [
+            17483.352,
+            19560.327,
+            18746.412,
+            18742.63,
+            18956.415
+          ],
+          "min": 17483.352,
+          "max": 19560.327
+        },
+        "requests_per_sec": {
+          "n": 5,
+          "median": 18746.412,
+          "mean": 18697.8272,
+          "ci95": [
+            17483.352,
+            19560.327
+          ],
+          "ci_degenerate": false,
+          "values": [
+            17483.352,
+            19560.327,
+            18746.412,
+            18742.63,
+            18956.415
+          ],
+          "min": 17483.352,
+          "max": 19560.327
+        },
+        "statements_per_sec": {
+          "n": 5,
+          "median": 18746.412,
+          "mean": 18697.549600000002,
+          "ci95": [
+            17483.352,
+            19559.494
+          ],
+          "ci_degenerate": false,
+          "values": [
+            17483.352,
+            19559.494,
+            18746.412,
+            18742.186,
+            18956.304
+          ],
+          "min": 17483.352,
+          "max": 19559.494
+        },
+        "p50_us": {
+          "n": 5,
+          "median": 751.0,
+          "mean": 752.0,
+          "ci95": [
+            718.0,
+            797.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            797.0,
+            718.0,
+            753.0,
+            751.0,
+            741.0
+          ],
+          "min": 718.0,
+          "max": 797.0
+        },
+        "p99_us": {
+          "n": 5,
+          "median": 5947.0,
+          "mean": 6033.4,
+          "ci95": [
+            5698.0,
+            6551.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            6551.0,
+            5698.0,
+            5947.0,
+            6035.0,
+            5936.0
+          ],
+          "min": 5698.0,
+          "max": 6551.0
+        },
+        "p999_us": {
+          "n": 5,
+          "median": 8993.0,
+          "mean": 8947.4,
+          "ci95": [
+            8274.0,
+            9767.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            9767.0,
+            8274.0,
+            8614.0,
+            8993.0,
+            9089.0
+          ],
+          "min": 8274.0,
+          "max": 9767.0
+        },
+        "max_us": {
+          "n": 5,
+          "median": 5011375.0,
+          "mean": 5010645.0,
+          "ci95": [
+            5005293.0,
+            5014378.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            5014378.0,
+            5008841.0,
+            5013338.0,
+            5011375.0,
+            5005293.0
+          ],
+          "min": 5005293.0,
+          "max": 5014378.0
+        },
+        "mean_us": {
+          "n": 5,
+          "median": 1706.01,
+          "mean": 1712.7459999999999,
+          "ci95": [
+            1634.97,
+            1829.23
+          ],
+          "ci_degenerate": false,
+          "values": [
+            1829.23,
+            1634.97,
+            1706.01,
+            1706.35,
+            1687.17
+          ],
+          "min": 1634.97,
+          "max": 1829.23
+        },
+        "error_rate_pct": {
+          "n": 5,
+          "median": 0.000586078868633352,
+          "mean": 0.0014433664905340018,
+          "ci95": [
+            0.0,
+            0.004259947687842393
+          ],
+          "ci_degenerate": false,
+          "values": [
+            0.0,
+            0.004259947687842393,
+            0.0,
+            0.002370805896194264,
+            0.000586078868633352
+          ],
+          "min": 0.0,
+          "max": 0.004259947687842393
+        },
+        "leader_cpu_pct": {
+          "n": 5,
+          "median": 32.67,
+          "mean": 32.322,
+          "ci95": [
+            30.45,
+            33.11
+          ],
+          "ci_degenerate": false,
+          "values": [
+            33.11,
+            30.45,
+            32.87,
+            32.51,
+            32.67
+          ],
+          "min": 30.45,
+          "max": 33.11
+        }
+      }
+    },
+    "router-orig-base-c32": {
+      "name": "router-orig-base-c32",
+      "kind": "b",
+      "n": 5,
+      "reps": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "runs": [
+        {
+          "group": "router-orig-base-c32",
+          "rep": 1,
+          "dir": "router-orig-base-c32-r1",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 272098,
+            "errors": 0,
+            "statements": 272098,
+            "duration_sec": 18.003,
+            "target_p99_us": 80000.0,
+            "p50_us": 1681.0,
+            "p99_us": 7502.0,
+            "p999_us": 10503.0,
+            "max_us": 17910.0,
+            "mean_us": 2116.24,
+            "lat_count": 272098,
+            "requests_per_sec": 15114.377,
+            "statements_per_sec": 15114.377,
+            "throughput": 15114.377,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 31.6
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 304033,
+              "leader_hits": 0,
+              "replica_hits": 304033,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 177131,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 126902,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "router-orig-base-c32-r1/read.json",
+            "router-orig-base-c32-r1/pidstat-leader.txt",
+            "router-orig-base-c32-r1/router-stats.json"
+          ]
+        },
+        {
+          "group": "router-orig-base-c32",
+          "rep": 2,
+          "dir": "router-orig-base-c32-r2",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 317332,
+            "errors": 0,
+            "statements": 317332,
+            "duration_sec": 18.003,
+            "target_p99_us": 80000.0,
+            "p50_us": 1475.0,
+            "p99_us": 6142.0,
+            "p999_us": 8772.0,
+            "max_us": 14715.0,
+            "mean_us": 1814.37,
+            "lat_count": 317332,
+            "requests_per_sec": 17626.861,
+            "statements_per_sec": 17626.861,
+            "throughput": 17626.861,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 30.47
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 350587,
+              "leader_hits": 0,
+              "replica_hits": 350587,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 178226,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 172361,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "router-orig-base-c32-r2/read.json",
+            "router-orig-base-c32-r2/pidstat-leader.txt",
+            "router-orig-base-c32-r2/router-stats.json"
+          ]
+        },
+        {
+          "group": "router-orig-base-c32",
+          "rep": 3,
+          "dir": "router-orig-base-c32-r3",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 311702,
+            "errors": 0,
+            "statements": 311702,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 1496.0,
+            "p99_us": 6203.0,
+            "p999_us": 8472.0,
+            "max_us": 13796.0,
+            "mean_us": 1847.14,
+            "lat_count": 311702,
+            "requests_per_sec": 17314.704,
+            "statements_per_sec": 17314.704,
+            "throughput": 17314.704,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 30.58
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 347171,
+              "leader_hits": 0,
+              "replica_hits": 347170,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 196815,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 150355,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "router-orig-base-c32-r3/read.json",
+            "router-orig-base-c32-r3/pidstat-leader.txt",
+            "router-orig-base-c32-r3/router-stats.json"
+          ]
+        },
+        {
+          "group": "router-orig-base-c32",
+          "rep": 4,
+          "dir": "router-orig-base-c32-r4",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 303572,
+            "errors": 0,
+            "statements": 303572,
+            "duration_sec": 18.003,
+            "target_p99_us": 80000.0,
+            "p50_us": 1532.0,
+            "p99_us": 6452.0,
+            "p999_us": 9133.0,
+            "max_us": 16949.0,
+            "mean_us": 1896.66,
+            "lat_count": 303572,
+            "requests_per_sec": 16862.022,
+            "statements_per_sec": 16862.022,
+            "throughput": 16862.022,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 30.6
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 338225,
+              "leader_hits": 0,
+              "replica_hits": 338225,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 181175,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 157050,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "router-orig-base-c32-r4/read.json",
+            "router-orig-base-c32-r4/pidstat-leader.txt",
+            "router-orig-base-c32-r4/router-stats.json"
+          ]
+        },
+        {
+          "group": "router-orig-base-c32",
+          "rep": 5,
+          "dir": "router-orig-base-c32-r5",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 320924,
+            "errors": 0,
+            "statements": 320924,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 1474.0,
+            "p99_us": 5861.0,
+            "p999_us": 8327.0,
+            "max_us": 17187.0,
+            "mean_us": 1794.01,
+            "lat_count": 320924,
+            "requests_per_sec": 17826.823,
+            "statements_per_sec": 17826.823,
+            "throughput": 17826.823,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 30.67
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 356061,
+              "leader_hits": 0,
+              "replica_hits": 356061,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 155812,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 200249,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "router-orig-base-c32-r5/read.json",
+            "router-orig-base-c32-r5/pidstat-leader.txt",
+            "router-orig-base-c32-r5/router-stats.json"
+          ]
+        }
+      ],
+      "metrics": {
+        "throughput": {
+          "n": 5,
+          "median": 17314.704,
+          "mean": 16948.957400000003,
+          "ci95": [
+            15114.377,
+            17826.823
+          ],
+          "ci_degenerate": false,
+          "values": [
+            15114.377,
+            17626.861,
+            17314.704,
+            16862.022,
+            17826.823
+          ],
+          "min": 15114.377,
+          "max": 17826.823
+        },
+        "requests_per_sec": {
+          "n": 5,
+          "median": 17314.704,
+          "mean": 16948.957400000003,
+          "ci95": [
+            15114.377,
+            17826.823
+          ],
+          "ci_degenerate": false,
+          "values": [
+            15114.377,
+            17626.861,
+            17314.704,
+            16862.022,
+            17826.823
+          ],
+          "min": 15114.377,
+          "max": 17826.823
+        },
+        "statements_per_sec": {
+          "n": 5,
+          "median": 17314.704,
+          "mean": 16948.957400000003,
+          "ci95": [
+            15114.377,
+            17826.823
+          ],
+          "ci_degenerate": false,
+          "values": [
+            15114.377,
+            17626.861,
+            17314.704,
+            16862.022,
+            17826.823
+          ],
+          "min": 15114.377,
+          "max": 17826.823
+        },
+        "p50_us": {
+          "n": 5,
+          "median": 1496.0,
+          "mean": 1531.6,
+          "ci95": [
+            1474.0,
+            1681.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            1681.0,
+            1475.0,
+            1496.0,
+            1532.0,
+            1474.0
+          ],
+          "min": 1474.0,
+          "max": 1681.0
+        },
+        "p99_us": {
+          "n": 5,
+          "median": 6203.0,
+          "mean": 6432.0,
+          "ci95": [
+            5861.0,
+            7502.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            7502.0,
+            6142.0,
+            6203.0,
+            6452.0,
+            5861.0
+          ],
+          "min": 5861.0,
+          "max": 7502.0
+        },
+        "p999_us": {
+          "n": 5,
+          "median": 8772.0,
+          "mean": 9041.4,
+          "ci95": [
+            8327.0,
+            10503.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            10503.0,
+            8772.0,
+            8472.0,
+            9133.0,
+            8327.0
+          ],
+          "min": 8327.0,
+          "max": 10503.0
+        },
+        "max_us": {
+          "n": 5,
+          "median": 16949.0,
+          "mean": 16111.4,
+          "ci95": [
+            13796.0,
+            17910.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            17910.0,
+            14715.0,
+            13796.0,
+            16949.0,
+            17187.0
+          ],
+          "min": 13796.0,
+          "max": 17910.0
+        },
+        "mean_us": {
+          "n": 5,
+          "median": 1847.14,
+          "mean": 1893.684,
+          "ci95": [
+            1794.01,
+            2116.24
+          ],
+          "ci_degenerate": false,
+          "values": [
+            2116.24,
+            1814.37,
+            1847.14,
+            1896.66,
+            1794.01
+          ],
+          "min": 1794.01,
+          "max": 2116.24
+        },
+        "error_rate_pct": {
+          "n": 5,
+          "median": 0.0,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci_degenerate": true,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "min": 0.0,
+          "max": 0.0
+        },
+        "leader_cpu_pct": {
+          "n": 5,
+          "median": 30.6,
+          "mean": 30.784000000000002,
+          "ci95": [
+            30.47,
+            31.6
+          ],
+          "ci_degenerate": false,
+          "values": [
+            31.6,
+            30.47,
+            30.58,
+            30.6,
+            30.67
+          ],
+          "min": 30.47,
+          "max": 31.6
+        }
+      }
+    },
+    "router-orig-lag-c32": {
+      "name": "router-orig-lag-c32",
+      "kind": "b",
+      "n": 5,
+      "reps": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "runs": [
+        {
+          "group": "router-orig-lag-c32",
+          "rep": 1,
+          "dir": "router-orig-lag-c32-r1",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 202232,
+            "errors": 0,
+            "statements": 202232,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 1651.0,
+            "p99_us": 7161.0,
+            "p999_us": 10571.0,
+            "max_us": 5015963.0,
+            "mean_us": 2847.46,
+            "lat_count": 202232,
+            "requests_per_sec": 11233.823,
+            "statements_per_sec": 11233.823,
+            "throughput": 11233.823,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 34.4
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 232520,
+              "leader_hits": 0,
+              "replica_hits": 232520,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 129951,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 102569,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "router-orig-lag-c32-r1/read.json",
+            "router-orig-lag-c32-r1/pidstat-leader.txt",
+            "router-orig-lag-c32-r1/router-stats.json"
+          ]
+        },
+        {
+          "group": "router-orig-lag-c32",
+          "rep": 2,
+          "dir": "router-orig-lag-c32-r2",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 218195,
+            "errors": 1,
+            "statements": 218194,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 1542.0,
+            "p99_us": 6522.0,
+            "p999_us": 9432.0,
+            "max_us": 5015868.0,
+            "mean_us": 2639.14,
+            "lat_count": 218195,
+            "requests_per_sec": 12120.344,
+            "statements_per_sec": 12120.288,
+            "throughput": 12120.344,
+            "error_rate_pct": 0.0004583056440340063,
+            "leader_cpu_pct": 33.87
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 250273,
+              "leader_hits": 0,
+              "replica_hits": 250273,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 120614,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 129659,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [
+            "errors=1（错误率 0.00%；若为故障注入场景属预期）"
+          ],
+          "inputs": [
+            "router-orig-lag-c32-r2/read.json",
+            "router-orig-lag-c32-r2/pidstat-leader.txt",
+            "router-orig-lag-c32-r2/router-stats.json"
+          ]
+        },
+        {
+          "group": "router-orig-lag-c32",
+          "rep": 3,
+          "dir": "router-orig-lag-c32-r3",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 224994,
+            "errors": 2,
+            "statements": 224992,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 1529.0,
+            "p99_us": 6062.0,
+            "p999_us": 8916.0,
+            "max_us": 5011651.0,
+            "mean_us": 2559.39,
+            "lat_count": 224994,
+            "requests_per_sec": 12497.975,
+            "statements_per_sec": 12497.864,
+            "throughput": 12497.975,
+            "error_rate_pct": 0.0008889125932247082,
+            "leader_cpu_pct": 33.87
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 257809,
+              "leader_hits": 0,
+              "replica_hits": 257809,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 120189,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 137620,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [
+            "errors=2（错误率 0.00%；若为故障注入场景属预期）"
+          ],
+          "inputs": [
+            "router-orig-lag-c32-r3/read.json",
+            "router-orig-lag-c32-r3/pidstat-leader.txt",
+            "router-orig-lag-c32-r3/router-stats.json"
+          ]
+        },
+        {
+          "group": "router-orig-lag-c32",
+          "rep": 4,
+          "dir": "router-orig-lag-c32-r4",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 223070,
+            "errors": 3,
+            "statements": 223067,
+            "duration_sec": 18.003,
+            "target_p99_us": 80000.0,
+            "p50_us": 1525.0,
+            "p99_us": 6232.0,
+            "p999_us": 8864.0,
+            "max_us": 5016034.0,
+            "mean_us": 2581.3,
+            "lat_count": 223070,
+            "requests_per_sec": 12390.824,
+            "statements_per_sec": 12390.657,
+            "throughput": 12390.824,
+            "error_rate_pct": 0.0013448693235307303,
+            "leader_cpu_pct": 33.87
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 256248,
+              "leader_hits": 0,
+              "replica_hits": 256248,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 135589,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 120659,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [
+            "errors=3（错误率 0.00%；若为故障注入场景属预期）"
+          ],
+          "inputs": [
+            "router-orig-lag-c32-r4/read.json",
+            "router-orig-lag-c32-r4/pidstat-leader.txt",
+            "router-orig-lag-c32-r4/router-stats.json"
+          ]
+        },
+        {
+          "group": "router-orig-lag-c32",
+          "rep": 5,
+          "dir": "router-orig-lag-c32-r5",
+          "layout": "summary",
+          "mode": "read",
+          "is_read": true,
+          "latency_source": "summary.json",
+          "metrics": {
+            "requests": 216388,
+            "errors": 0,
+            "statements": 216388,
+            "duration_sec": 18.002,
+            "target_p99_us": 80000.0,
+            "p50_us": 1534.0,
+            "p99_us": 6726.0,
+            "p999_us": 9515.0,
+            "max_us": 5011441.0,
+            "mean_us": 2661.21,
+            "lat_count": 216388,
+            "requests_per_sec": 12020.387,
+            "statements_per_sec": 12020.387,
+            "throughput": 12020.387,
+            "error_rate_pct": 0.0,
+            "leader_cpu_pct": 34.13
+          },
+          "parts": [],
+          "series": {
+            "router_stats": {
+              "total": 248691,
+              "leader_hits": 0,
+              "replica_hits": 248691,
+              "errors": 0,
+              "fallbacks": 0,
+              "replicas": [
+                {
+                  "addr": "http://127.0.0.1:4007",
+                  "hits": 121987,
+                  "errors": 0,
+                  "healthy": true
+                },
+                {
+                  "addr": "http://127.0.0.1:4009",
+                  "hits": 126704,
+                  "errors": 0,
+                  "healthy": true
+                }
+              ]
+            }
+          },
+          "context": {},
+          "warnings": [],
+          "inputs": [
+            "router-orig-lag-c32-r5/read.json",
+            "router-orig-lag-c32-r5/pidstat-leader.txt",
+            "router-orig-lag-c32-r5/router-stats.json"
+          ]
+        }
+      ],
+      "metrics": {
+        "throughput": {
+          "n": 5,
+          "median": 12120.344,
+          "mean": 12052.670600000001,
+          "ci95": [
+            11233.823,
+            12497.975
+          ],
+          "ci_degenerate": false,
+          "values": [
+            11233.823,
+            12120.344,
+            12497.975,
+            12390.824,
+            12020.387
+          ],
+          "min": 11233.823,
+          "max": 12497.975
+        },
+        "requests_per_sec": {
+          "n": 5,
+          "median": 12120.344,
+          "mean": 12052.670600000001,
+          "ci95": [
+            11233.823,
+            12497.975
+          ],
+          "ci_degenerate": false,
+          "values": [
+            11233.823,
+            12120.344,
+            12497.975,
+            12390.824,
+            12020.387
+          ],
+          "min": 11233.823,
+          "max": 12497.975
+        },
+        "statements_per_sec": {
+          "n": 5,
+          "median": 12120.288,
+          "mean": 12052.6038,
+          "ci95": [
+            11233.823,
+            12497.864
+          ],
+          "ci_degenerate": false,
+          "values": [
+            11233.823,
+            12120.288,
+            12497.864,
+            12390.657,
+            12020.387
+          ],
+          "min": 11233.823,
+          "max": 12497.864
+        },
+        "p50_us": {
+          "n": 5,
+          "median": 1534.0,
+          "mean": 1556.2,
+          "ci95": [
+            1525.0,
+            1651.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            1651.0,
+            1542.0,
+            1529.0,
+            1525.0,
+            1534.0
+          ],
+          "min": 1525.0,
+          "max": 1651.0
+        },
+        "p99_us": {
+          "n": 5,
+          "median": 6522.0,
+          "mean": 6540.6,
+          "ci95": [
+            6062.0,
+            7161.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            7161.0,
+            6522.0,
+            6062.0,
+            6232.0,
+            6726.0
+          ],
+          "min": 6062.0,
+          "max": 7161.0
+        },
+        "p999_us": {
+          "n": 5,
+          "median": 9432.0,
+          "mean": 9459.6,
+          "ci95": [
+            8864.0,
+            10571.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            10571.0,
+            9432.0,
+            8916.0,
+            8864.0,
+            9515.0
+          ],
+          "min": 8864.0,
+          "max": 10571.0
+        },
+        "max_us": {
+          "n": 5,
+          "median": 5015868.0,
+          "mean": 5014191.4,
+          "ci95": [
+            5011441.0,
+            5016034.0
+          ],
+          "ci_degenerate": false,
+          "values": [
+            5015963.0,
+            5015868.0,
+            5011651.0,
+            5016034.0,
+            5011441.0
+          ],
+          "min": 5011441.0,
+          "max": 5016034.0
+        },
+        "mean_us": {
+          "n": 5,
+          "median": 2639.14,
+          "mean": 2657.7,
+          "ci95": [
+            2559.39,
+            2847.46
+          ],
+          "ci_degenerate": false,
+          "values": [
+            2847.46,
+            2639.14,
+            2559.39,
+            2581.3,
+            2661.21
+          ],
+          "min": 2559.39,
+          "max": 2847.46
+        },
+        "error_rate_pct": {
+          "n": 5,
+          "median": 0.0004583056440340063,
+          "mean": 0.0005384175121578889,
+          "ci95": [
+            0.0,
+            0.0013448693235307303
+          ],
+          "ci_degenerate": false,
+          "values": [
+            0.0,
+            0.0004583056440340063,
+            0.0008889125932247082,
+            0.0013448693235307303,
+            0.0
+          ],
+          "min": 0.0,
+          "max": 0.0013448693235307303
+        },
+        "leader_cpu_pct": {
+          "n": 5,
+          "median": 33.87,
+          "mean": 34.028,
+          "ci95": [
+            33.87,
+            34.4
+          ],
+          "ci_degenerate": false,
+          "values": [
+            34.4,
+            33.87,
+            33.87,
+            33.87,
+            34.13
+          ],
+          "min": 33.87,
+          "max": 34.4
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "native-rr-base-c32": {
+      "control": "native-rr-base-c32",
+      "metrics": {}
+    },
+    "native-rr-lag-c32": {
+      "control": "native-rr-base-c32",
+      "metrics": {
+        "throughput": {
+          "n1": 5,
+          "n2": 5,
+          "U": 0.0,
+          "U_control": 25.0,
+          "mu": 12.5,
+          "z": -2.5067182457620487,
+          "p": 0.01218578035534482,
+          "p_exact": 0.007936507936507936,
+          "effect_r": -0.7926939108909795,
+          "tie_corrected": false,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 18746.412,
+          "control_median": 28100.204,
+          "group_values": [
+            17483.352,
+            19560.327,
+            18746.412,
+            18742.63,
+            18956.415
+          ],
+          "control_values": [
+            24987.296,
+            27711.521,
+            28695.102,
+            28302.713,
+            28100.204
+          ]
+        },
+        "p99_us": {
+          "n1": 5,
+          "n2": 5,
+          "U": 21.0,
+          "U_control": 4.0,
+          "mu": 12.5,
+          "z": 1.6711454971746993,
+          "p": 0.0946929425994759,
+          "p_exact": 0.09523809523809523,
+          "effect_r": 0.5284626072606531,
+          "tie_corrected": false,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 5947.0,
+          "control_median": 5485.0,
+          "group_values": [
+            6551.0,
+            5698.0,
+            5947.0,
+            6035.0,
+            5936.0
+          ],
+          "control_values": [
+            6337.0,
+            5514.0,
+            5395.0,
+            5378.0,
+            5485.0
+          ]
+        },
+        "error_rate_pct": {
+          "n1": 5,
+          "n2": 5,
+          "U": 20.0,
+          "U_control": 5.0,
+          "mu": 12.5,
+          "z": 1.799082334888101,
+          "p": 0.07200565755549804,
+          "p_exact": 0.16666666666666666,
+          "effect_r": 0.5689197876420209,
+          "tie_corrected": true,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 0.000586078868633352,
+          "control_median": 0.0,
+          "group_values": [
+            0.0,
+            0.004259947687842393,
+            0.0,
+            0.002370805896194264,
+            0.000586078868633352
+          ],
+          "control_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "leader_cpu_pct": {
+          "n1": 5,
+          "n2": 5,
+          "U": 25.0,
+          "U_control": 0.0,
+          "mu": 12.5,
+          "z": 2.5067182457620487,
+          "p": 0.01218578035534482,
+          "p_exact": 0.007936507936507936,
+          "effect_r": 0.7926939108909795,
+          "tie_corrected": false,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 32.67,
+          "control_median": 25.2,
+          "group_values": [
+            33.11,
+            30.45,
+            32.87,
+            32.51,
+            32.67
+          ],
+          "control_values": [
+            26.18,
+            24.72,
+            25.4,
+            25.2,
+            24.65
+          ]
+        }
+      }
+    },
+    "router-orig-base-c32": {
+      "control": "native-rr-base-c32",
+      "metrics": {
+        "throughput": {
+          "n1": 5,
+          "n2": 5,
+          "U": 0.0,
+          "U_control": 25.0,
+          "mu": 12.5,
+          "z": -2.5067182457620487,
+          "p": 0.01218578035534482,
+          "p_exact": 0.007936507936507936,
+          "effect_r": -0.7926939108909795,
+          "tie_corrected": false,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 17314.704,
+          "control_median": 28100.204,
+          "group_values": [
+            15114.377,
+            17626.861,
+            17314.704,
+            16862.022,
+            17826.823
+          ],
+          "control_values": [
+            24987.296,
+            27711.521,
+            28695.102,
+            28302.713,
+            28100.204
+          ]
+        },
+        "p99_us": {
+          "n1": 5,
+          "n2": 5,
+          "U": 22.0,
+          "U_control": 3.0,
+          "mu": 12.5,
+          "z": 1.8800386843215366,
+          "p": 0.06010280593886631,
+          "p_exact": 0.05555555555555555,
+          "effect_r": 0.5945204331682347,
+          "tie_corrected": false,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 6203.0,
+          "control_median": 5485.0,
+          "group_values": [
+            7502.0,
+            6142.0,
+            6203.0,
+            6452.0,
+            5861.0
+          ],
+          "control_values": [
+            6337.0,
+            5514.0,
+            5395.0,
+            5378.0,
+            5485.0
+          ]
+        },
+        "error_rate_pct": {
+          "n1": 5,
+          "n2": 5,
+          "U": 12.5,
+          "U_control": 12.5,
+          "mu": 12.5,
+          "z": 0.0,
+          "p": 1.0,
+          "p_exact": 1.0,
+          "effect_r": 0.0,
+          "tie_corrected": true,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 0.0,
+          "control_median": 0.0,
+          "group_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "control_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "leader_cpu_pct": {
+          "n1": 5,
+          "n2": 5,
+          "U": 25.0,
+          "U_control": 0.0,
+          "mu": 12.5,
+          "z": 2.5067182457620487,
+          "p": 0.01218578035534482,
+          "p_exact": 0.007936507936507936,
+          "effect_r": 0.7926939108909795,
+          "tie_corrected": false,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 30.6,
+          "control_median": 25.2,
+          "group_values": [
+            31.6,
+            30.47,
+            30.58,
+            30.6,
+            30.67
+          ],
+          "control_values": [
+            26.18,
+            24.72,
+            25.4,
+            25.2,
+            24.65
+          ]
+        }
+      }
+    },
+    "router-orig-lag-c32": {
+      "control": "native-rr-base-c32",
+      "metrics": {
+        "throughput": {
+          "n1": 5,
+          "n2": 5,
+          "U": 0.0,
+          "U_control": 25.0,
+          "mu": 12.5,
+          "z": -2.5067182457620487,
+          "p": 0.01218578035534482,
+          "p_exact": 0.007936507936507936,
+          "effect_r": -0.7926939108909795,
+          "tie_corrected": false,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 12120.344,
+          "control_median": 28100.204,
+          "group_values": [
+            11233.823,
+            12120.344,
+            12497.975,
+            12390.824,
+            12020.387
+          ],
+          "control_values": [
+            24987.296,
+            27711.521,
+            28695.102,
+            28302.713,
+            28100.204
+          ]
+        },
+        "p99_us": {
+          "n1": 5,
+          "n2": 5,
+          "U": 23.0,
+          "U_control": 2.0,
+          "mu": 12.5,
+          "z": 2.088931871468374,
+          "p": 0.036713856362704134,
+          "p_exact": 0.031746031746031744,
+          "effect_r": 0.6605782590758164,
+          "tie_corrected": false,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 6522.0,
+          "control_median": 5485.0,
+          "group_values": [
+            7161.0,
+            6522.0,
+            6062.0,
+            6232.0,
+            6726.0
+          ],
+          "control_values": [
+            6337.0,
+            5514.0,
+            5395.0,
+            5378.0,
+            5485.0
+          ]
+        },
+        "error_rate_pct": {
+          "n1": 5,
+          "n2": 5,
+          "U": 20.0,
+          "U_control": 5.0,
+          "mu": 12.5,
+          "z": 1.799082334888101,
+          "p": 0.07200565755549804,
+          "p_exact": 0.16666666666666666,
+          "effect_r": 0.5689197876420209,
+          "tie_corrected": true,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 0.0004583056440340063,
+          "control_median": 0.0,
+          "group_values": [
+            0.0,
+            0.0004583056440340063,
+            0.0008889125932247082,
+            0.0013448693235307303,
+            0.0
+          ],
+          "control_values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "leader_cpu_pct": {
+          "n1": 5,
+          "n2": 5,
+          "U": 25.0,
+          "U_control": 0.0,
+          "mu": 12.5,
+          "z": 2.5376665566608687,
+          "p": 0.011159425282914772,
+          "p_exact": 0.007936507936507936,
+          "effect_r": 0.8024806261085079,
+          "tie_corrected": true,
+          "note": "two-sided Mann-Whitney U, normal approx with tie & continuity correction",
+          "group_median": 33.87,
+          "control_median": 25.2,
+          "group_values": [
+            34.4,
+            33.87,
+            33.87,
+            33.87,
+            34.13
+          ],
+          "control_values": [
+            26.18,
+            24.72,
+            25.4,
+            25.2,
+            24.65
+          ]
+        }
+      }
+    }
+  },
+  "missing_repeats": [],
+  "issues": [
+    "[native-rr-lag-c32 r2] errors=15（错误率 0.00%；若为故障注入场景属预期）",
+    "[native-rr-lag-c32 r4] errors=8（错误率 0.00%；若为故障注入场景属预期）",
+    "[native-rr-lag-c32 r5] errors=2（错误率 0.00%；若为故障注入场景属预期）",
+    "[router-orig-lag-c32 r2] errors=1（错误率 0.00%；若为故障注入场景属预期）",
+    "[router-orig-lag-c32 r3] errors=2（错误率 0.00%；若为故障注入场景属预期）",
+    "[router-orig-lag-c32 r4] errors=3（错误率 0.00%；若为故障注入场景属预期）"
+  ],
+  "charts": [
+    {
+      "file": "charts/b_01_qps_errors.png",
+      "caption": "QPS 与错误率对比（左：QPS；右：错误率）"
+    },
+    {
+      "file": "charts/b_02_leader_cpu.png",
+      "caption": "Leader 节点 CPU 使用率（pidstat Average %CPU）"
+    },
+    {
+      "file": "charts/b_03_latency_quantiles.png",
+      "caption": "读延迟分位对比（对数纵轴）"
+    },
+    {
+      "file": "charts/b_04_router_stats.png",
+      "caption": "路由器副本命中分布"
+    }
+  ]
+}

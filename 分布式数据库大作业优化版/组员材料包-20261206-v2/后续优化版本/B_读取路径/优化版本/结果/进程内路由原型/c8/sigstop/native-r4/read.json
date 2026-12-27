@@ -1,0 +1,38 @@
+{
+  "label": "native-c8",
+  "mode": "read",
+  "addrs": [
+    "http://127.0.0.1:4007",
+    "http://127.0.0.1:4009"
+  ],
+  "concurrency": 8,
+  "batch": 1,
+  "duration_sec": 8.023,
+  "requests": 35368,
+  "errors": 4,
+  "statements": 35364,
+  "requests_per_sec": 4408.153,
+  "statements_per_sec": 4407.655,
+  "latency": {
+    "count": 35368,
+    "mean_us": 1813.66,
+    "p50_us": 513,
+    "p90_us": 1284,
+    "p95_us": 1666,
+    "p99_us": 2502,
+    "p999_us": 3880,
+    "min_us": 126,
+    "max_us": 5011160
+  },
+  "start": "2026-12-27T19:23:21.911698969+08:00",
+  "end": "2026-12-27T19:23:31.935013458+08:00",
+  "extra": {
+    "freshness": "1s",
+    "level": "none",
+    "queue": "false",
+    "rate": "0",
+    "total_elapsed_sec": "10.023",
+    "transaction": "false",
+    "warmup": "2s"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "leader": "http://127.0.0.1:4001",
+  "leader_commit": 35238,
+  "leader_last_poll_ns": 1798370647022961888,
+  "leader_poll_errors": 0,
+  "replica_timeout_ms": 250,
+  "total": 102436,
+  "leader_hits": 31,
+  "replica_hits": 102413,
+  "fallbacks": 31,
+  "errors": 8,
+  "client_errors": 0,
+  "client_cancels": 0,
+  "replica_timeouts": 8,
+  "successful_fallbacks": 8,
+  "replica_status_errors": 0,
+  "replica_semantic_errors": 0,
+  "replicas": [
+    {
+      "addr": "http://127.0.0.1:4007",
+      "healthy": false,
+      "applied_index": 32335,
+      "lag": 2903,
+      "attempts": 30473,
+      "hits": 30473,
+      "errors": 8,
+      "successes": 30465,
+      "in_flight": 0,
+      "blocked_until_ns": 1798370650021479488,
+      "cooldown_entries": 14
+    },
+    {
+      "addr": "http://127.0.0.1:4009",
+      "healthy": true,
+      "applied_index": 35237,
+      "lag": 1,
+      "attempts": 71940,
+      "hits": 71940,
+      "errors": 0,
+      "successes": 71940,
+      "in_flight": 0,
+      "blocked_until_ns": 0,
+      "cooldown_entries": 0
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "injection": "SIGSTOP node4 5s",
+  "stop_at_ms": 5004,
+  "cont_at_ms": 10015,
+  "stop_ms": 5011
+}

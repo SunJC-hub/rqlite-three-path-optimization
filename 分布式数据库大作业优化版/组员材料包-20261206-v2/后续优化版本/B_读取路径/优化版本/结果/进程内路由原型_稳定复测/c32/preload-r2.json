@@ -1,0 +1,12 @@
+{
+  "addrs": [
+    "http://127.0.0.1:4001"
+  ],
+  "batch": 256,
+  "concurrency": 2,
+  "elapsed_sec": 0.483,
+  "errors": 0,
+  "label": "",
+  "rows": 20000,
+  "rows_per_sec": 41445.132
+}

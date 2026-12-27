@@ -1,0 +1,24 @@
+BEGIN { printf("leader_distro_pid=%d namespace_inode=%u sample_seconds=8\n",$1,$2); }
+tracepoint:syscalls:sys_enter_fdatasync
+/comm == "rqlited" && curtask->nsproxy->pid_ns_for_children->ns.inum == $2/ {
+ $p=curtask->group_leader->thread_pid;
+ $local=$p->numbers[0].nr;
+ if ($p->level==1) { $local=$p->numbers[1].nr; }
+ if ($p->level==2) { $local=$p->numbers[2].nr; }
+ if ($p->level==3) { $local=$p->numbers[3].nr; }
+ @kernel_to_distro[pid,$local]=count();
+ @all[$local]=count(); @count=count();
+ @start[tid]=nsecs; @owner[tid]=$local;
+ if ($local==$1) { @leader=count(); }
+}
+tracepoint:syscalls:sys_exit_fdatasync
+/comm == "rqlited" && curtask->nsproxy->pid_ns_for_children->ns.inum == $2/ {
+ if (@start[tid]) {
+  $us=(nsecs-@start[tid])/1000;
+  @us=hist($us); @max_us=max($us); @completed=count();
+  if (@owner[tid]==$1) { @leader_us=hist($us); @leader_max_us=max($us); @leader_completed=count(); }
+  delete(@start[tid]);delete(@owner[tid]);
+ } else { @unmatched_exit=count(); }
+}
+interval:s:8 { exit(); }
+END { clear(@start);clear(@owner); }

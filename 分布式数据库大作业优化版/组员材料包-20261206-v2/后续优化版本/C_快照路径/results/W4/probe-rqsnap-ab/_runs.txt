@@ -1,0 +1,9 @@
+[03:07:08] leader=node1 orders_rows=500000
+[03:07:11] === mode=legacy rep=1: rqsnap dry-run verbose 26s + 2x10s burst (gap 5s) ===
+[03:07:37] mode=legacy ticks=25 events=["low-load-window","low-load-window","low-load-window","low-load-window"]
+[03:07:39] === mode=new rep=1: rqsnap dry-run verbose 26s + 2x10s burst (gap 5s) ===
+[03:08:05] mode=new ticks=25 events=["low-load-window","low-load-window"]
+[03:08:07] === mode=legacy rep=2: rqsnap dry-run verbose 26s + 2x10s burst (gap 5s) ===
+[03:08:33] mode=legacy ticks=25 events=["low-load-window","low-load-window","low-load-window","low-load-window"]
+[03:08:35] === mode=new rep=2: rqsnap dry-run verbose 26s + 2x10s burst (gap 5s) ===
+[03:09:01] mode=new ticks=25 events=["low-load-window","low-load-window"]
